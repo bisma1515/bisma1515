@@ -1,39 +1,61 @@
-<img src="./evo-banner_2.svg" width="100%">
+![Banner](./evo-banner_2.svg)
 
-<div align="center">
+# Rubisma Baruna Cakra
 
-<h1>Rubisma Baruna Cakra</h1>
+**Informatics Engineering Student — Indonesia**
 
-**Informatics Engineering Student | Building better things, one commit at a time.**
+![Divider](./divider.svg)
 
-📍 Indonesia &nbsp;|&nbsp; 📅 Joined on 2024
+> Building, learning, and shipping — one project at a time.
 
-</div>
+![Tagline](./tagline.svg)
 
-<img src="./divider.svg" width="100%">
+## 👋 About Me
+
+Hi, I'm Rubisma Baruna Cakra, an Informatics Engineering student from Indonesia.
+
+- 🎓 Informatics Engineering Student
+- 📍 Indonesia
+- 📅 Joined GitHub in 2025
+- 🌱 Focused on building real projects and learning by doing
 
 ## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
-  <img src="https://img.shields.io/badge/PHP-000000?style=flat-square&logo=php&logoColor=white" alt="PHP">
-  <img src="https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=white" alt="HTML">
-  <img src="https://img.shields.io/badge/CSS3-000000?style=flat-square&logo=css3&logoColor=white" alt="CSS">
-  <img src="https://img.shields.io/badge/MySQL-000000?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/VS%20Code-000000?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code">
-  <img src="https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=white" alt="Linux">
-</p>
+Technologies I actually use in my public repositories:
 
-<img src="./divider.svg" width="100%">
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
-<img src="./tagline.svg" width="100%">
+## 🌱 Currently Learning
 
-<p align="center">
-  <a href="https://github.com/bisma1515?tab=followers"><img src="https://img.shields.io/github/followers/bisma1515?style=for-the-badge&logo=github&logoColor=white&labelColor=000000&color=1757d6" alt="GitHub Followers"></a>
-</p>
+> These are technologies I'm currently learning — not yet mastered or proven in my repositories:
 
-<img src="./footer-art.svg" width="100%">
+- Python — currently learning
+- PHP — currently learning
+- MySQL — currently learning
+- Docker — currently learning
+- Linux — currently learning
+
+## 🚀 Featured Projects
+
+### 1. [day-1-Build-Simple-Full-Stack-dApps](https://github.com/bisma1515/day-1-Build-Simple-Full-Stack-dApps)
+A simple full-stack dApp built on day 1 — my first step into building decentralized applications end-to-end.
+
+### 2. [day-2-Smart-Contract-Fundamentals-Solidity-Avalanche-](https://github.com/bisma1515/day-2-Smart-Contract-Fundamentals-Solidity-Avalanche-)
+Smart contract fundamentals in Solidity on Avalanche — learning how contracts work, from basics to deployment concepts.
+
+### 3. [Hello-World-Java](https://github.com/bisma1515/Hello-World-Java)
+My Hello World project in Java — the starting point of my Java journey.
+
+## 📊 GitHub Stats
+
+![Rubisma's GitHub stats](https://github-readme-stats.vercel.app/api?username=bisma1515&show_icons=true&theme=default)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bisma1515&layout=compact)
+
+![Divider](./divider.svg)
+
+![Footer Art](./footer-art.svg)
