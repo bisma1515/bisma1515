@@ -4,6 +4,12 @@
   <img alt="Rubisma Baruna Cakra — Retro F1 profile, Senna McLaren MP4/4 at Spa-Francorchamps" src="./assets/f1-hero-light.svg" width="100%">
 </picture>
 </p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/f1-radio-dark.svg">
+  <img alt="Race Radio ticker" src="./assets/f1-radio-light.svg" width="100%">
+</picture>
+</p>
 
 # Rubisma Baruna Cakra
 
@@ -24,6 +30,7 @@
   <img alt="Building, learning, and shipping — one project at a time." src="./assets/f1-tagline-light.svg" width="100%">
 </picture>
 </p>
+
 
 <p align="center">
 <picture>
@@ -107,6 +114,13 @@ My Hello World project in Java — the starting point of my Java journey.
   <img alt="Featured Race — Day-2 Smart Contract Fundamentals, IEM Vault" src="./assets/f1-quest-light.svg" width="100%">
 </picture>
 </p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/f1-season-dark.svg">
+  <img alt="Championship Standings — Season 2025" src="./assets/f1-season-light.svg" width="100%">
+</picture>
+</p>
+
 
 <p align="center">
 <picture>

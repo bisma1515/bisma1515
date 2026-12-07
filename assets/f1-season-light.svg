@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Championship Standings — Season 2025, for fun">
+  <rect width="1200" height="300" fill="#f2e8d5"/>
+  <rect x="12" y="12" width="1176" height="276" fill="none" stroke="#1e3a5f" stroke-width="3"/>
+  <rect x="20" y="20" width="1160" height="260" fill="none" stroke="#c9a227" stroke-width="1.5"/>
+  <text x="60" y="52" font-family="Courier New, monospace" font-size="17" font-weight="bold" letter-spacing="2" fill="#1e3a5f">CHAMPIONSHIP STANDINGS</text>
+  <text x="1140" y="52" font-family="Courier New, monospace" font-size="15" font-weight="bold" letter-spacing="2" fill="#6b6252" text-anchor="end">SEASON 2025 · FOR FUN</text>
+  <rect x="60" y="76" width="1080" height="52" rx="4" fill="#fbf6e9"/>
+  <rect x="60" y="76" width="10" height="52" fill="#c1272d"/>
+  <text x="92" y="110" font-family="Courier New, monospace" font-size="20" font-weight="bold" fill="#1e3a5f">P1</text>
+  <text x="150" y="110" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#1e3a5f">#12 SENNA</text>
+  <text x="420" y="109" font-family="Courier New, monospace" font-size="14" fill="#6b6252">McLAREN MP4/4</text>
+  <text x="820" y="110" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#1e3a5f" text-anchor="end">112 PTS</text>
+  <text x="980" y="109" font-family="Courier New, monospace" font-size="14" fill="#6b6252" text-anchor="end">3 WINS</text>
+  <rect x="60" y="138" width="1080" height="52" rx="4" fill="#fbf6e9"/>
+  <rect x="60" y="138" width="10" height="52" fill="#2563eb"/>
+  <text x="92" y="172" font-family="Courier New, monospace" font-size="20" font-weight="bold" fill="#1e3a5f">P2</text>
+  <text x="150" y="172" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#1e3a5f">#2 RIVAL</text>
+  <text x="420" y="171" font-family="Courier New, monospace" font-size="14" fill="#6b6252">CHALLENGER</text>
+  <text x="820" y="172" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#1e3a5f" text-anchor="end">98 PTS</text>
+  <text x="980" y="171" font-family="Courier New, monospace" font-size="14" fill="#6b6252" text-anchor="end">2 WINS</text>
+  <rect x="60" y="200" width="1080" height="52" rx="4" fill="#fbf6e9"/>
+  <rect x="60" y="200" width="10" height="52" fill="#ca8a04"/>
+  <text x="92" y="234" font-family="Courier New, monospace" font-size="20" font-weight="bold" fill="#1e3a5f">P3</text>
+  <text x="150" y="234" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#1e3a5f">#5 LOTUS</text>
+  <text x="420" y="233" font-family="Courier New, monospace" font-size="14" fill="#6b6252">UNDERDOG</text>
+  <text x="820" y="234" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#1e3a5f" text-anchor="end">87 PTS</text>
+  <text x="980" y="233" font-family="Courier New, monospace" font-size="14" fill="#6b6252" text-anchor="end">1 WIN</text>
+  <text x="600" y="276" font-family="Courier New, monospace" font-size="13" font-weight="bold" letter-spacing="2" fill="#6b6252" text-anchor="middle">NEXT RACE · MONZA — THE DUEL CONTINUES</text>
+</svg>
