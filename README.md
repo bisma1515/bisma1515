@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/f1-hero-dark.svg">
-  <img alt="Rubisma Baruna Cakra — Informatics Engineering Student, Retro Grand Prix profile" src="./assets/f1-hero-light.svg" width="100%">
+  <img alt="Rubisma Baruna Cakra — Retro F1 profile, Senna McLaren MP4/4 at Spa-Francorchamps" src="./assets/f1-hero-light.svg" width="100%">
 </picture>
 </p>
 

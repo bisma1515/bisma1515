@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Featured Race — Day-2 Smart Contract Fundamentals, IEM Vault">
   <style>
-    @keyframes questRed{0.0%{transform:translate(830.0px,190.0px) rotate(-90.0deg)}4.2%{transform:translate(843.9px,169.0px) rotate(-33.8deg)}8.3%{transform:translate(867.6px,158.1px) rotate(-18.1deg)}12.5%{transform:translate(892.3px,151.8px) rotate(-11.2deg)}16.7%{transform:translate(918.6px,147.8px) rotate(-6.5deg)}20.8%{transform:translate(944.9px,145.6px) rotate(-3.0deg)}25.0%{transform:translate(970.0px,145.0px) rotate(0.0deg)}29.2%{transform:translate(995.1px,145.6px) rotate(3.0deg)}33.3%{transform:translate(1021.4px,147.8px) rotate(6.5deg)}37.5%{transform:translate(1047.7px,151.8px) rotate(11.2deg)}41.7%{transform:translate(1072.4px,158.1px) rotate(18.1deg)}45.8%{transform:translate(1096.1px,169.0px) rotate(33.8deg)}50.0%{transform:translate(1110.0px,190.0px) rotate(90.0deg)}54.2%{transform:translate(1096.1px,211.0px) rotate(146.2deg)}58.3%{transform:translate(1072.4px,221.9px) rotate(161.9deg)}62.5%{transform:translate(1047.7px,228.2px) rotate(168.8deg)}66.7%{transform:translate(1021.4px,232.2px) rotate(173.5deg)}70.8%{transform:translate(995.1px,234.4px) rotate(177.0deg)}75.0%{transform:translate(970.0px,235.0px) rotate(180.0deg)}79.2%{transform:translate(944.9px,234.4px) rotate(-177.0deg)}83.3%{transform:translate(918.6px,232.2px) rotate(-173.5deg)}87.5%{transform:translate(892.3px,228.2px) rotate(-168.8deg)}91.7%{transform:translate(867.6px,221.9px) rotate(-161.9deg)}95.8%{transform:translate(843.9px,211.0px) rotate(-146.2deg)}100.0%{transform:translate(830.0px,190.0px) rotate(-90.0deg)}}
+    @keyframes questRed{0.0%{transform:translate(832.0px,196.5px) rotate(-90.0deg)}1.7%{transform:translate(833.9px,186.1px) rotate(-66.0deg)}3.3%{transform:translate(841.0px,178.5px) rotate(-26.5deg)}5.0%{transform:translate(851.3px,177.0px) rotate(13.0deg)}6.7%{transform:translate(859.7px,183.2px) rotate(53.7deg)}8.3%{transform:translate(864.9px,192.4px) rotate(61.8deg)}10.0%{transform:translate(871.8px,200.2px) rotate(23.4deg)}11.7%{transform:translate(880.9px,196.5px) rotate(-50.8deg)}13.3%{transform:translate(887.4px,188.2px) rotate(-46.9deg)}15.0%{transform:translate(896.7px,183.6px) rotate(-1.6deg)}16.7%{transform:translate(907.1px,184.4px) rotate(7.0deg)}18.3%{transform:translate(917.6px,185.9px) rotate(8.4deg)}20.0%{transform:translate(928.4px,187.5px) rotate(8.7deg)}21.7%{transform:translate(938.7px,189.1px) rotate(8.6deg)}23.3%{transform:translate(949.1px,190.6px) rotate(8.3deg)}25.0%{transform:translate(959.6px,192.1px) rotate(7.9deg)}26.7%{transform:translate(970.1px,193.5px) rotate(7.3deg)}28.3%{transform:translate(981.1px,194.9px) rotate(6.6deg)}30.0%{transform:translate(991.3px,196.0px) rotate(5.7deg)}31.7%{transform:translate(1001.7px,196.9px) rotate(4.8deg)}33.3%{transform:translate(1012.7px,197.7px) rotate(3.9deg)}35.0%{transform:translate(1023.2px,198.4px) rotate(3.1deg)}36.7%{transform:translate(1033.6px,198.9px) rotate(2.5deg)}38.3%{transform:translate(1044.4px,199.3px) rotate(2.1deg)}40.0%{transform:translate(1054.8px,199.7px) rotate(2.0deg)}41.7%{transform:translate(1065.7px,200.1px) rotate(2.3deg)}43.3%{transform:translate(1076.3px,200.6px) rotate(1.5deg)}45.0%{transform:translate(1086.8px,200.6px) rotate(-0.9deg)}46.7%{transform:translate(1097.3px,200.9px) rotate(10.2deg)}48.3%{transform:translate(1103.9px,208.1px) rotate(86.3deg)}50.0%{transform:translate(1099.6px,217.4px) rotate(137.2deg)}51.7%{transform:translate(1090.9px,223.4px) rotate(149.0deg)}53.3%{transform:translate(1082.6px,230.0px) rotate(127.2deg)}55.0%{transform:translate(1077.3px,239.1px) rotate(117.2deg)}56.7%{transform:translate(1071.8px,248.2px) rotate(129.4deg)}58.3%{transform:translate(1062.7px,253.1px) rotate(166.5deg)}60.0%{transform:translate(1052.2px,253.9px) rotate(183.3deg)}61.7%{transform:translate(1041.7px,251.7px) rotate(203.8deg)}63.3%{transform:translate(1031.7px,248.2px) rotate(190.7deg)}65.0%{transform:translate(1021.1px,247.4px) rotate(178.9deg)}66.7%{transform:translate(1010.7px,248.2px) rotate(174.6deg)}68.3%{transform:translate(999.9px,249.0px) rotate(177.3deg)}70.0%{transform:translate(989.5px,248.6px) rotate(190.1deg)}71.7%{transform:translate(979.5px,245.1px) rotate(207.4deg)}73.3%{transform:translate(969.9px,240.3px) rotate(200.0deg)}75.0%{transform:translate(959.5px,238.9px) rotate(174.3deg)}76.7%{transform:translate(949.4px,242.0px) rotate(154.6deg)}78.3%{transform:translate(939.9px,246.6px) rotate(158.1deg)}80.0%{transform:translate(929.6px,249.0px) rotate(176.5deg)}81.7%{transform:translate(919.0px,248.0px) rotate(192.4deg)}83.3%{transform:translate(908.7px,245.5px) rotate(190.6deg)}85.0%{transform:translate(898.0px,245.2px) rotate(172.1deg)}86.7%{transform:translate(887.6px,245.6px) rotate(182.8deg)}88.3%{transform:translate(877.1px,244.4px) rotate(190.7deg)}90.0%{transform:translate(866.8px,241.8px) rotate(197.5deg)}91.7%{transform:translate(856.7px,237.9px) rotate(205.0deg)}93.3%{transform:translate(847.9px,232.4px) rotate(217.8deg)}95.0%{transform:translate(840.3px,225.0px) rotate(231.6deg)}96.7%{transform:translate(835.9px,215.8px) rotate(290.6deg)}98.3%{transform:translate(836.5px,205.7px) rotate(233.6deg)}100.0%{transform:translate(832.0px,196.5px) rotate(270.0deg)}}
     .carQuestRed{animation:questRed 8s linear infinite}
     @media (prefers-reduced-motion: reduce){*{animation:none!important}}
   </style>
@@ -10,17 +10,37 @@
       <rect width="4" height="4" fill="#0d1117"/>
       <rect x="4" y="4" width="4" height="4" fill="#0d1117"/>
     </pattern>
-    <path id="miniTrack" d="M 830,190 C 830,130 1110,130 1110,190 C 1110,250 830,250 830,190 Z"/>
+    <path id="spaPath" d="M 205,373 C 205,348 215,328 240,323 C 265,318 278,338 288,360 C 298,380 312,393 328,376 C 342,360 350,340 372,340 C 400,340 480,356 580,368 C 680,380 760,380 820,383 C 870,386 898,376 902,400 C 906,424 878,436 856,450 C 838,466 832,493 818,508 C 800,524 758,524 738,512 C 700,496 665,508 625,508 C 585,508 575,486 545,482 C 512,478 495,502 462,507 C 430,512 405,493 375,498 C 340,503 295,493 262,476 C 235,460 222,443 214,426 C 218,414 224,406 216,396 C 210,388 204,382 205,373 Z"/>
     <g id="carRed">
-      <rect x="-24" y="-11" width="7" height="22" rx="1.5" fill="#20242a"/>
-      <rect x="-16" y="-12.5" width="9" height="5" rx="1" fill="#14171b"/>
-      <rect x="-16" y="7.5" width="9" height="5" rx="1" fill="#14171b"/>
-      <rect x="8" y="-12" width="8" height="5" rx="1" fill="#14171b"/>
-      <rect x="8" y="7" width="8" height="5" rx="1" fill="#14171b"/>
-      <path d="M -18,-5 L 8,-5 L 12,-3 L 26,0 L 12,3 L 8,5 L -18,5 Z" fill="#f85149"/>
-      <rect x="-14" y="-4" width="13" height="8" fill="#da3633"/>
-      <circle cx="-4" cy="0" r="3.4" fill="#e6edf3"/>
-      <circle cx="-4" cy="0" r="1.7" fill="#20242a"/>
+      <rect x="-30" y="-14" width="5" height="28" rx="1" fill="#da3633"/>
+      <rect x="-30" y="-14" width="5" height="4" fill="#e6edf3"/>
+      <rect x="-30" y="10" width="5" height="4" fill="#e6edf3"/>
+      <rect x="-25" y="-8" width="4" height="16" fill="#20242a"/>
+      <rect x="-22" y="-14" width="8" height="5" rx="1" fill="#14171b"/>
+      <rect x="-22" y="9" width="8" height="5" rx="1" fill="#14171b"/>
+      <line x1="-18" y1="-9" x2="-10" y2="-4" stroke="#8b949e" stroke-width="1"/>
+      <line x1="-18" y1="9" x2="-10" y2="4" stroke="#8b949e" stroke-width="1"/>
+      <rect x="-21" y="-4.5" width="13" height="9" rx="2" fill="#e6edf3"/>
+      <rect x="-21" y="-4.5" width="13" height="2" fill="#f85149"/>
+      <text x="-14.5" y="3.5" font-family="Courier New, monospace" font-size="6.5" font-weight="bold" fill="#f85149" text-anchor="middle">12</text>
+      <rect x="-8" y="-10" width="13" height="5" rx="1.5" fill="#f85149"/>
+      <rect x="-8" y="5" width="13" height="5" rx="1.5" fill="#f85149"/>
+      <rect x="3" y="-10" width="2" height="5" fill="#20242a"/>
+      <rect x="3" y="5" width="2" height="5" fill="#20242a"/>
+      <ellipse cx="0" cy="0" rx="4.5" ry="4" fill="#e6edf3"/>
+      <circle cx="0" cy="0" r="3" fill="#ffd400"/>
+      <rect x="-3" y="-0.8" width="6" height="1.6" fill="#3fb950"/>
+      <rect x="2" y="-7.5" width="3" height="2" fill="#20242a"/>
+      <rect x="2" y="5.5" width="3" height="2" fill="#20242a"/>
+      <line x1="14" y1="-9" x2="6" y2="-4" stroke="#8b949e" stroke-width="1"/>
+      <line x1="14" y1="9" x2="6" y2="4" stroke="#8b949e" stroke-width="1"/>
+      <rect x="10" y="-14" width="7" height="5" rx="1" fill="#14171b"/>
+      <rect x="10" y="9" width="7" height="5" rx="1" fill="#14171b"/>
+      <path d="M 5,-3 L 26,-1.2 L 30,0 L 26,1.2 L 5,3 Z" fill="#f85149"/>
+      <path d="M 24,-1.2 L 30,0 L 24,1.2 Z" fill="#e6edf3"/>
+      <rect x="28" y="-13" width="4" height="26" rx="1" fill="#f85149"/>
+      <rect x="28" y="-13" width="4" height="4" fill="#e6edf3"/>
+      <rect x="28" y="9" width="4" height="4" fill="#e6edf3"/>
     </g>
   </defs>
 
@@ -36,10 +56,12 @@
   <text x="60" y="250" font-family="Verdana, Arial, sans-serif" font-size="17" fill="#c9d1d9">compare, EQ presets. Live on GitHub Pages.</text>
   <text x="60" y="292" font-family="Courier New, monospace" font-size="14" fill="#e6edf3">bisma1515.github.io/day-2-Smart-Contract-Fundamentals-Solidity-Avalanche-/</text>
 
-  <use href="#miniTrack" xlink:href="#miniTrack" fill="none" stroke="#2ea043" stroke-width="44" stroke-linejoin="round"/>
-  <use href="#miniTrack" xlink:href="#miniTrack" fill="none" stroke="#30363d" stroke-width="28" stroke-linejoin="round"/>
-  <use href="#miniTrack" xlink:href="#miniTrack" fill="none" stroke="#e6edf3" stroke-width="2.5" stroke-dasharray="10 9"/>
-  <use href="#carRed" xlink:href="#carRed" transform="translate(970,132)" class="carQuestRed">
+  <g transform="translate(752,51) scale(0.39)">
+    <use href="#spaPath" xlink:href="#spaPath" fill="none" stroke="#2ea043" stroke-width="80" stroke-linejoin="round"/>
+    <use href="#spaPath" xlink:href="#spaPath" fill="none" stroke="#30363d" stroke-width="56" stroke-linejoin="round"/>
+    <use href="#spaPath" xlink:href="#spaPath" fill="none" stroke="#e6edf3" stroke-width="6" stroke-dasharray="14 12"/>
+  </g>
+  <use href="#carRed" xlink:href="#carRed" transform="translate(986,200) rotate(3)" class="carQuestRed">
     
   </use>
   <text x="970" y="296" font-family="Courier New, monospace" font-size="15" font-weight="bold" letter-spacing="2" fill="#3fb950" text-anchor="middle">● LIVE ON GITHUB PAGES</text>

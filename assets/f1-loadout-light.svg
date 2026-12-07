@@ -6,15 +6,35 @@
   </style>
   <defs>
     <g id="carRed">
-      <rect x="-24" y="-11" width="7" height="22" rx="1.5" fill="#20242a"/>
-      <rect x="-16" y="-12.5" width="9" height="5" rx="1" fill="#14171b"/>
-      <rect x="-16" y="7.5" width="9" height="5" rx="1" fill="#14171b"/>
-      <rect x="8" y="-12" width="8" height="5" rx="1" fill="#14171b"/>
-      <rect x="8" y="7" width="8" height="5" rx="1" fill="#14171b"/>
-      <path d="M -18,-5 L 8,-5 L 12,-3 L 26,0 L 12,3 L 8,5 L -18,5 Z" fill="#c1272d"/>
-      <rect x="-14" y="-4" width="13" height="8" fill="#8f1d22"/>
-      <circle cx="-4" cy="0" r="3.4" fill="#f2e8d5"/>
-      <circle cx="-4" cy="0" r="1.7" fill="#20242a"/>
+      <rect x="-30" y="-14" width="5" height="28" rx="1" fill="#8f1d22"/>
+      <rect x="-30" y="-14" width="5" height="4" fill="#f2e8d5"/>
+      <rect x="-30" y="10" width="5" height="4" fill="#f2e8d5"/>
+      <rect x="-25" y="-8" width="4" height="16" fill="#20242a"/>
+      <rect x="-22" y="-14" width="8" height="5" rx="1" fill="#14171b"/>
+      <rect x="-22" y="9" width="8" height="5" rx="1" fill="#14171b"/>
+      <line x1="-18" y1="-9" x2="-10" y2="-4" stroke="#6b6252" stroke-width="1"/>
+      <line x1="-18" y1="9" x2="-10" y2="4" stroke="#6b6252" stroke-width="1"/>
+      <rect x="-21" y="-4.5" width="13" height="9" rx="2" fill="#f2e8d5"/>
+      <rect x="-21" y="-4.5" width="13" height="2" fill="#c1272d"/>
+      <text x="-14.5" y="3.5" font-family="Courier New, monospace" font-size="6.5" font-weight="bold" fill="#c1272d" text-anchor="middle">12</text>
+      <rect x="-8" y="-10" width="13" height="5" rx="1.5" fill="#c1272d"/>
+      <rect x="-8" y="5" width="13" height="5" rx="1.5" fill="#c1272d"/>
+      <rect x="3" y="-10" width="2" height="5" fill="#20242a"/>
+      <rect x="3" y="5" width="2" height="5" fill="#20242a"/>
+      <ellipse cx="0" cy="0" rx="4.5" ry="4" fill="#f2e8d5"/>
+      <circle cx="0" cy="0" r="3" fill="#ffd400"/>
+      <rect x="-3" y="-0.8" width="6" height="1.6" fill="#2e7d32"/>
+      <rect x="2" y="-7.5" width="3" height="2" fill="#20242a"/>
+      <rect x="2" y="5.5" width="3" height="2" fill="#20242a"/>
+      <line x1="14" y1="-9" x2="6" y2="-4" stroke="#6b6252" stroke-width="1"/>
+      <line x1="14" y1="9" x2="6" y2="4" stroke="#6b6252" stroke-width="1"/>
+      <rect x="10" y="-14" width="7" height="5" rx="1" fill="#14171b"/>
+      <rect x="10" y="9" width="7" height="5" rx="1" fill="#14171b"/>
+      <path d="M 5,-3 L 26,-1.2 L 30,0 L 26,1.2 L 5,3 Z" fill="#c1272d"/>
+      <path d="M 24,-1.2 L 30,0 L 24,1.2 Z" fill="#f2e8d5"/>
+      <rect x="28" y="-13" width="4" height="26" rx="1" fill="#c1272d"/>
+      <rect x="28" y="-13" width="4" height="4" fill="#f2e8d5"/>
+      <rect x="28" y="9" width="4" height="4" fill="#f2e8d5"/>
     </g>
   </defs>
 

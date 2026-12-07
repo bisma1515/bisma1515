@@ -1,9 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Thanks for visiting — see you at the next Grand Prix">
   <style>
     @keyframes endRed{0.0%{transform:translate(40.0px,225.0px) rotate(0.0deg)}10.0%{transform:translate(152.0px,225.0px) rotate(0.0deg)}20.0%{transform:translate(264.0px,225.0px) rotate(0.0deg)}30.0%{transform:translate(376.0px,225.0px) rotate(0.0deg)}40.0%{transform:translate(488.0px,225.0px) rotate(0.0deg)}50.0%{transform:translate(600.0px,225.0px) rotate(0.0deg)}60.0%{transform:translate(712.0px,225.0px) rotate(0.0deg)}70.0%{transform:translate(824.0px,225.0px) rotate(0.0deg)}80.0%{transform:translate(936.0px,225.0px) rotate(0.0deg)}90.0%{transform:translate(1048.0px,225.0px) rotate(0.0deg)}100.0%{transform:translate(1160.0px,225.0px) rotate(0.0deg)}}
-    .carEndBlue{animation:endRed 7s linear infinite;animation-delay:-3.5s}
-    @keyframes endRed{0.0%{transform:translate(40.0px,225.0px) rotate(0.0deg)}10.0%{transform:translate(152.0px,225.0px) rotate(0.0deg)}20.0%{transform:translate(264.0px,225.0px) rotate(0.0deg)}30.0%{transform:translate(376.0px,225.0px) rotate(0.0deg)}40.0%{transform:translate(488.0px,225.0px) rotate(0.0deg)}50.0%{transform:translate(600.0px,225.0px) rotate(0.0deg)}60.0%{transform:translate(712.0px,225.0px) rotate(0.0deg)}70.0%{transform:translate(824.0px,225.0px) rotate(0.0deg)}80.0%{transform:translate(936.0px,225.0px) rotate(0.0deg)}90.0%{transform:translate(1048.0px,225.0px) rotate(0.0deg)}100.0%{transform:translate(1160.0px,225.0px) rotate(0.0deg)}}
     .carEndRed{animation:endRed 7s linear infinite}
+    .carEndBlue{animation:endRed 7s linear infinite;animation-delay:-3.5s}
     @media (prefers-reduced-motion: reduce){*{animation:none!important}}
   </style>
   <defs>
@@ -14,26 +13,66 @@
     </pattern>
     <path id="straightPath" d="M 40,225 L 1160,225"/>
     <g id="carRed">
-      <rect x="-24" y="-11" width="7" height="22" rx="1.5" fill="#20242a"/>
-      <rect x="-16" y="-12.5" width="9" height="5" rx="1" fill="#14171b"/>
-      <rect x="-16" y="7.5" width="9" height="5" rx="1" fill="#14171b"/>
-      <rect x="8" y="-12" width="8" height="5" rx="1" fill="#14171b"/>
-      <rect x="8" y="7" width="8" height="5" rx="1" fill="#14171b"/>
-      <path d="M -18,-5 L 8,-5 L 12,-3 L 26,0 L 12,3 L 8,5 L -18,5 Z" fill="#f85149"/>
-      <rect x="-14" y="-4" width="13" height="8" fill="#da3633"/>
-      <circle cx="-4" cy="0" r="3.4" fill="#e6edf3"/>
-      <circle cx="-4" cy="0" r="1.7" fill="#20242a"/>
+      <rect x="-30" y="-14" width="5" height="28" rx="1" fill="#da3633"/>
+      <rect x="-30" y="-14" width="5" height="4" fill="#e6edf3"/>
+      <rect x="-30" y="10" width="5" height="4" fill="#e6edf3"/>
+      <rect x="-25" y="-8" width="4" height="16" fill="#20242a"/>
+      <rect x="-22" y="-14" width="8" height="5" rx="1" fill="#14171b"/>
+      <rect x="-22" y="9" width="8" height="5" rx="1" fill="#14171b"/>
+      <line x1="-18" y1="-9" x2="-10" y2="-4" stroke="#8b949e" stroke-width="1"/>
+      <line x1="-18" y1="9" x2="-10" y2="4" stroke="#8b949e" stroke-width="1"/>
+      <rect x="-21" y="-4.5" width="13" height="9" rx="2" fill="#e6edf3"/>
+      <rect x="-21" y="-4.5" width="13" height="2" fill="#f85149"/>
+      <text x="-14.5" y="3.5" font-family="Courier New, monospace" font-size="6.5" font-weight="bold" fill="#f85149" text-anchor="middle">12</text>
+      <rect x="-8" y="-10" width="13" height="5" rx="1.5" fill="#f85149"/>
+      <rect x="-8" y="5" width="13" height="5" rx="1.5" fill="#f85149"/>
+      <rect x="3" y="-10" width="2" height="5" fill="#20242a"/>
+      <rect x="3" y="5" width="2" height="5" fill="#20242a"/>
+      <ellipse cx="0" cy="0" rx="4.5" ry="4" fill="#e6edf3"/>
+      <circle cx="0" cy="0" r="3" fill="#ffd400"/>
+      <rect x="-3" y="-0.8" width="6" height="1.6" fill="#3fb950"/>
+      <rect x="2" y="-7.5" width="3" height="2" fill="#20242a"/>
+      <rect x="2" y="5.5" width="3" height="2" fill="#20242a"/>
+      <line x1="14" y1="-9" x2="6" y2="-4" stroke="#8b949e" stroke-width="1"/>
+      <line x1="14" y1="9" x2="6" y2="4" stroke="#8b949e" stroke-width="1"/>
+      <rect x="10" y="-14" width="7" height="5" rx="1" fill="#14171b"/>
+      <rect x="10" y="9" width="7" height="5" rx="1" fill="#14171b"/>
+      <path d="M 5,-3 L 26,-1.2 L 30,0 L 26,1.2 L 5,3 Z" fill="#f85149"/>
+      <path d="M 24,-1.2 L 30,0 L 24,1.2 Z" fill="#e6edf3"/>
+      <rect x="28" y="-13" width="4" height="26" rx="1" fill="#f85149"/>
+      <rect x="28" y="-13" width="4" height="4" fill="#e6edf3"/>
+      <rect x="28" y="9" width="4" height="4" fill="#e6edf3"/>
     </g>
     <g id="carBlue">
-      <rect x="-24" y="-11" width="7" height="22" rx="1.5" fill="#20242a"/>
-      <rect x="-16" y="-12.5" width="9" height="5" rx="1" fill="#14171b"/>
-      <rect x="-16" y="7.5" width="9" height="5" rx="1" fill="#14171b"/>
-      <rect x="8" y="-12" width="8" height="5" rx="1" fill="#14171b"/>
-      <rect x="8" y="7" width="8" height="5" rx="1" fill="#14171b"/>
-      <path d="M -18,-5 L 8,-5 L 12,-3 L 26,0 L 12,3 L 8,5 L -18,5 Z" fill="#58a6ff"/>
-      <rect x="-14" y="-4" width="13" height="8" fill="#1f6feb"/>
-      <circle cx="-4" cy="0" r="3.4" fill="#e6edf3"/>
-      <circle cx="-4" cy="0" r="1.7" fill="#20242a"/>
+      <rect x="-30" y="-14" width="5" height="28" rx="1" fill="#3b82f6"/>
+      <rect x="-30" y="-14" width="5" height="4" fill="#e6edf3"/>
+      <rect x="-30" y="10" width="5" height="4" fill="#e6edf3"/>
+      <rect x="-25" y="-8" width="4" height="16" fill="#20242a"/>
+      <rect x="-22" y="-14" width="8" height="5" rx="1" fill="#14171b"/>
+      <rect x="-22" y="9" width="8" height="5" rx="1" fill="#14171b"/>
+      <line x1="-18" y1="-9" x2="-10" y2="-4" stroke="#8b949e" stroke-width="1"/>
+      <line x1="-18" y1="9" x2="-10" y2="4" stroke="#8b949e" stroke-width="1"/>
+      <rect x="-21" y="-4.5" width="13" height="9" rx="2" fill="#e6edf3"/>
+      <rect x="-21" y="-4.5" width="13" height="2" fill="#60a5fa"/>
+      <text x="-14.5" y="3.5" font-family="Courier New, monospace" font-size="6.5" font-weight="bold" fill="#60a5fa" text-anchor="middle">2</text>
+      <rect x="-8" y="-10" width="13" height="5" rx="1.5" fill="#60a5fa"/>
+      <rect x="-8" y="5" width="13" height="5" rx="1.5" fill="#60a5fa"/>
+      <rect x="3" y="-10" width="2" height="5" fill="#20242a"/>
+      <rect x="3" y="5" width="2" height="5" fill="#20242a"/>
+      <ellipse cx="0" cy="0" rx="4.5" ry="4" fill="#e6edf3"/>
+      <circle cx="0" cy="0" r="3" fill="#e6edf3"/>
+      <rect x="-3" y="-0.8" width="6" height="1.6" fill="#20242a"/>
+      <rect x="2" y="-7.5" width="3" height="2" fill="#20242a"/>
+      <rect x="2" y="5.5" width="3" height="2" fill="#20242a"/>
+      <line x1="14" y1="-9" x2="6" y2="-4" stroke="#8b949e" stroke-width="1"/>
+      <line x1="14" y1="9" x2="6" y2="4" stroke="#8b949e" stroke-width="1"/>
+      <rect x="10" y="-14" width="7" height="5" rx="1" fill="#14171b"/>
+      <rect x="10" y="9" width="7" height="5" rx="1" fill="#14171b"/>
+      <path d="M 5,-3 L 26,-1.2 L 30,0 L 26,1.2 L 5,3 Z" fill="#60a5fa"/>
+      <path d="M 24,-1.2 L 30,0 L 24,1.2 Z" fill="#e6edf3"/>
+      <rect x="28" y="-13" width="4" height="26" rx="1" fill="#60a5fa"/>
+      <rect x="28" y="-13" width="4" height="4" fill="#e6edf3"/>
+      <rect x="28" y="9" width="4" height="4" fill="#e6edf3"/>
     </g>
   </defs>
 

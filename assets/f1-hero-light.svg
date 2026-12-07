@@ -1,10 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Rubisma Baruna Cakra — Informatics Engineering Student, Retro Grand Prix profile">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Rubisma Baruna Cakra — Informatics Engineering Student, Retro F1 profile, Senna McLaren MP4/4 at Spa-Francorchamps">
   <style>
-    @keyframes heroRed{0.0%{transform:translate(200.0px,480.0px) rotate(180.0deg)}2.5%{transform:translate(147.0px,467.4px) rotate(-149.8deg)}5.0%{transform:translate(118.4px,423.4px) rotate(-91.3deg)}7.5%{transform:translate(142.6px,376.7px) rotate(-38.9deg)}10.0%{transform:translate(193.7px,358.5px) rotate(-3.1deg)}12.5%{transform:translate(247.0px,368.5px) rotate(24.7deg)}15.0%{transform:translate(295.0px,356.3px) rotate(-47.0deg)}17.5%{transform:translate(334.2px,318.3px) rotate(-33.5deg)}20.0%{transform:translate(386.0px,303.3px) rotate(-0.0deg)}22.5%{transform:translate(440.0px,312.9px) rotate(16.5deg)}25.0%{transform:translate(492.5px,328.4px) rotate(13.3deg)}27.5%{transform:translate(547.4px,328.4px) rotate(-12.2deg)}30.0%{transform:translate(599.6px,311.9px) rotate(-18.8deg)}32.5%{transform:translate(652.9px,300.2px) rotate(-3.0deg)}35.0%{transform:translate(706.0px,311.4px) rotate(27.2deg)}37.5%{transform:translate(752.1px,341.1px) rotate(31.8deg)}40.0%{transform:translate(802.7px,360.4px) rotate(8.2deg)}42.5%{transform:translate(857.4px,356.0px) rotate(-15.4deg)}45.0%{transform:translate(909.5px,338.6px) rotate(-17.3deg)}47.5%{transform:translate(963.1px,330.0px) rotate(0.7deg)}50.0%{transform:translate(1017.3px,337.1px) rotate(14.6deg)}52.5%{transform:translate(1067.4px,359.8px) rotate(36.4deg)}55.0%{transform:translate(1098.2px,403.7px) rotate(76.9deg)}57.5%{transform:translate(1087.9px,455.7px) rotate(127.3deg)}60.0%{transform:translate(1042.7px,485.2px) rotate(162.4deg)}62.5%{transform:translate(988.6px,491.7px) rotate(-177.5deg)}65.0%{transform:translate(934.9px,481.5px) rotate(-160.8deg)}67.5%{transform:translate(885.5px,458.2px) rotate(-152.6deg)}70.0%{transform:translate(833.7px,440.7px) rotate(-173.7deg)}72.5%{transform:translate(779.7px,448.5px) rotate(156.6deg)}75.0%{transform:translate(732.4px,475.4px) rotate(150.7deg)}77.5%{transform:translate(681.1px,493.8px) rotate(171.5deg)}80.0%{transform:translate(625.9px,492.4px) rotate(-169.5deg)}82.5%{transform:translate(573.4px,477.4px) rotate(-161.7deg)}85.0%{transform:translate(520.0px,464.9px) rotate(-175.8deg)}87.5%{transform:translate(466.0px,471.7px) rotate(162.4deg)}90.0%{transform:translate(415.1px,492.6px) rotate(158.5deg)}92.5%{transform:translate(362.1px,504.6px) rotate(176.5deg)}95.0%{transform:translate(307.5px,500.7px) rotate(-168.6deg)}97.5%{transform:translate(254.5px,487.0px) rotate(-166.2deg)}100.0%{transform:translate(200.0px,480.0px) rotate(180.0deg)}}
-    .carHeroBlue{animation:heroRed 16s linear infinite;animation-delay:-8s}
-    @keyframes heroRed{0.0%{transform:translate(200.0px,480.0px) rotate(180.0deg)}2.5%{transform:translate(147.0px,467.4px) rotate(-149.8deg)}5.0%{transform:translate(118.4px,423.4px) rotate(-91.3deg)}7.5%{transform:translate(142.6px,376.7px) rotate(-38.9deg)}10.0%{transform:translate(193.7px,358.5px) rotate(-3.1deg)}12.5%{transform:translate(247.0px,368.5px) rotate(24.7deg)}15.0%{transform:translate(295.0px,356.3px) rotate(-47.0deg)}17.5%{transform:translate(334.2px,318.3px) rotate(-33.5deg)}20.0%{transform:translate(386.0px,303.3px) rotate(-0.0deg)}22.5%{transform:translate(440.0px,312.9px) rotate(16.5deg)}25.0%{transform:translate(492.5px,328.4px) rotate(13.3deg)}27.5%{transform:translate(547.4px,328.4px) rotate(-12.2deg)}30.0%{transform:translate(599.6px,311.9px) rotate(-18.8deg)}32.5%{transform:translate(652.9px,300.2px) rotate(-3.0deg)}35.0%{transform:translate(706.0px,311.4px) rotate(27.2deg)}37.5%{transform:translate(752.1px,341.1px) rotate(31.8deg)}40.0%{transform:translate(802.7px,360.4px) rotate(8.2deg)}42.5%{transform:translate(857.4px,356.0px) rotate(-15.4deg)}45.0%{transform:translate(909.5px,338.6px) rotate(-17.3deg)}47.5%{transform:translate(963.1px,330.0px) rotate(0.7deg)}50.0%{transform:translate(1017.3px,337.1px) rotate(14.6deg)}52.5%{transform:translate(1067.4px,359.8px) rotate(36.4deg)}55.0%{transform:translate(1098.2px,403.7px) rotate(76.9deg)}57.5%{transform:translate(1087.9px,455.7px) rotate(127.3deg)}60.0%{transform:translate(1042.7px,485.2px) rotate(162.4deg)}62.5%{transform:translate(988.6px,491.7px) rotate(-177.5deg)}65.0%{transform:translate(934.9px,481.5px) rotate(-160.8deg)}67.5%{transform:translate(885.5px,458.2px) rotate(-152.6deg)}70.0%{transform:translate(833.7px,440.7px) rotate(-173.7deg)}72.5%{transform:translate(779.7px,448.5px) rotate(156.6deg)}75.0%{transform:translate(732.4px,475.4px) rotate(150.7deg)}77.5%{transform:translate(681.1px,493.8px) rotate(171.5deg)}80.0%{transform:translate(625.9px,492.4px) rotate(-169.5deg)}82.5%{transform:translate(573.4px,477.4px) rotate(-161.7deg)}85.0%{transform:translate(520.0px,464.9px) rotate(-175.8deg)}87.5%{transform:translate(466.0px,471.7px) rotate(162.4deg)}90.0%{transform:translate(415.1px,492.6px) rotate(158.5deg)}92.5%{transform:translate(362.1px,504.6px) rotate(176.5deg)}95.0%{transform:translate(307.5px,500.7px) rotate(-168.6deg)}97.5%{transform:translate(254.5px,487.0px) rotate(-166.2deg)}100.0%{transform:translate(200.0px,480.0px) rotate(180.0deg)}}
-    .carHeroRed{animation:heroRed 16s linear infinite}
+    @keyframes heroRed{0.0%{transform:translate(205.0px,373.0px) rotate(-90.0deg)}1.1%{transform:translate(207.0px,355.0px) rotate(-76.0deg)}2.2%{transform:translate(214.5px,338.4px) rotate(-53.7deg)}3.3%{transform:translate(228.2px,326.9px) rotate(-26.5deg)}4.4%{transform:translate(245.4px,322.3px) rotate(-3.4deg)}5.6%{transform:translate(263.0px,326.4px) rotate(30.3deg)}6.7%{transform:translate(276.2px,338.9px) rotate(53.7deg)}7.8%{transform:translate(285.4px,354.4px) rotate(63.8deg)}8.9%{transform:translate(293.9px,370.2px) rotate(55.5deg)}10.0%{transform:translate(307.2px,382.6px) rotate(23.4deg)}11.1%{transform:translate(324.0px,379.7px) rotate(-37.6deg)}12.2%{transform:translate(335.8px,366.1px) rotate(-53.3deg)}13.3%{transform:translate(347.2px,351.8px) rotate(-46.9deg)}14.4%{transform:translate(361.9px,341.6px) rotate(-18.9deg)}15.6%{transform:translate(379.7px,340.3px) rotate(3.9deg)}16.7%{transform:translate(397.7px,342.1px) rotate(7.0deg)}17.8%{transform:translate(416.4px,344.6px) rotate(8.1deg)}18.9%{transform:translate(434.4px,347.3px) rotate(8.6deg)}20.0%{transform:translate(452.3px,350.0px) rotate(8.7deg)}21.1%{transform:translate(469.3px,352.6px) rotate(8.7deg)}22.2%{transform:translate(487.4px,355.3px) rotate(8.5deg)}23.3%{transform:translate(505.3px,358.0px) rotate(8.3deg)}24.4%{transform:translate(524.0px,360.7px) rotate(8.0deg)}25.6%{transform:translate(542.1px,363.2px) rotate(7.7deg)}26.7%{transform:translate(559.3px,365.4px) rotate(7.3deg)}27.8%{transform:translate(577.0px,367.6px) rotate(6.9deg)}28.9%{transform:translate(596.3px,369.9px) rotate(6.3deg)}30.0%{transform:translate(613.7px,371.7px) rotate(5.7deg)}31.1%{transform:translate(632.1px,373.4px) rotate(5.0deg)}32.2%{transform:translate(649.9px,374.9px) rotate(4.5deg)}33.3%{transform:translate(668.5px,376.2px) rotate(3.9deg)}34.4%{transform:translate(686.6px,377.4px) rotate(3.4deg)}35.6%{transform:translate(704.1px,378.3px) rotate(2.9deg)}36.7%{transform:translate(722.1px,379.2px) rotate(2.5deg)}37.8%{transform:translate(740.7px,380.0px) rotate(2.2deg)}38.9%{transform:translate(758.4px,380.6px) rotate(2.0deg)}40.0%{transform:translate(776.5px,381.3px) rotate(2.0deg)}41.1%{transform:translate(794.6px,381.9px) rotate(2.2deg)}42.2%{transform:translate(812.7px,382.7px) rotate(2.6deg)}43.3%{transform:translate(831.6px,383.5px) rotate(1.5deg)}44.4%{transform:translate(849.2px,383.6px) rotate(-0.6deg)}45.6%{transform:translate(867.4px,383.4px) rotate(-0.2deg)}46.7%{transform:translate(885.5px,384.4px) rotate(10.2deg)}47.8%{transform:translate(900.2px,394.0px) rotate(64.6deg)}48.9%{transform:translate(901.3px,411.9px) rotate(107.3deg)}50.0%{transform:translate(891.2px,426.6px) rotate(137.2deg)}51.1%{transform:translate(876.7px,437.4px) rotate(147.5deg)}52.2%{transform:translate(861.0px,446.9px) rotate(148.7deg)}53.3%{transform:translate(847.8px,459.0px) rotate(127.2deg)}54.4%{transform:translate(838.2px,474.3px) rotate(118.4deg)}55.6%{transform:translate(829.8px,490.4px) rotate(118.2deg)}56.7%{transform:translate(820.0px,505.7px) rotate(129.4deg)}57.8%{transform:translate(805.1px,515.6px) rotate(158.8deg)}58.9%{transform:translate(787.4px,519.8px) rotate(173.0deg)}60.0%{transform:translate(769.6px,520.4px) rotate(183.3deg)}61.1%{transform:translate(751.5px,517.5px) rotate(195.3deg)}62.2%{transform:translate(734.6px,510.6px) rotate(200.8deg)}63.3%{transform:translate(717.2px,505.7px) rotate(190.7deg)}64.4%{transform:translate(699.4px,503.8px) rotate(182.2deg)}65.6%{transform:translate(681.1px,504.1px) rotate(176.7deg)}66.7%{transform:translate(663.3px,505.5px) rotate(174.6deg)}67.8%{transform:translate(645.0px,507.2px) rotate(175.7deg)}68.9%{transform:translate(626.8px,508.0px) rotate(179.5deg)}70.0%{transform:translate(608.9px,506.6px) rotate(190.1deg)}71.1%{transform:translate(591.5px,501.5px) rotate(202.9deg)}72.2%{transform:translate(575.3px,493.2px) rotate(208.7deg)}73.3%{transform:translate(558.8px,485.4px) rotate(200.0deg)}74.4%{transform:translate(541.1px,481.7px) rotate(183.3deg)}75.6%{transform:translate(523.2px,483.4px) rotate(165.7deg)}76.7%{transform:translate(506.1px,489.9px) rotate(154.6deg)}77.8%{transform:translate(489.8px,497.9px) rotate(154.6deg)}78.9%{transform:translate(473.2px,504.5px) rotate(163.3deg)}80.0%{transform:translate(455.4px,507.7px) rotate(176.5deg)}81.1%{transform:translate(437.4px,506.7px) rotate(188.7deg)}82.2%{transform:translate(419.4px,502.9px) rotate(194.0deg)}83.3%{transform:translate(401.8px,498.8px) rotate(190.6deg)}84.4%{transform:translate(383.9px,497.2px) rotate(178.7deg)}85.6%{transform:translate(365.9px,499.0px) rotate(176.1deg)}86.7%{transform:translate(347.8px,499.1px) rotate(182.8deg)}87.8%{transform:translate(329.6px,497.3px) rotate(188.2deg)}88.9%{transform:translate(311.8px,494.0px) rotate(193.0deg)}90.0%{transform:translate(294.3px,489.2px) rotate(197.5deg)}91.1%{transform:translate(277.0px,482.9px) rotate(202.3deg)}92.2%{transform:translate(260.8px,475.3px) rotate(211.1deg)}93.3%{transform:translate(245.8px,465.1px) rotate(217.8deg)}94.4%{transform:translate(232.3px,452.9px) rotate(226.6deg)}95.6%{transform:translate(221.1px,438.7px) rotate(236.8deg)}96.7%{transform:translate(215.2px,422.5px) rotate(290.6deg)}97.8%{transform:translate(219.9px,405.2px) rotate(265.8deg)}98.9%{transform:translate(211.1px,389.6px) rotate(233.1deg)}100.0%{transform:translate(205.0px,373.0px) rotate(270.0deg)}}
     @keyframes flagWave{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+    .carHeroRed{animation:heroRed 20s linear infinite}
+    .carHeroBlue{animation:heroRed 20s linear infinite;animation-delay:-10s}
     .flagA{animation:flagWave 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:0% 100%}
     .flagB{animation:flagWave 1.6s ease-in-out infinite;animation-delay:-.8s;transform-box:fill-box;transform-origin:100% 100%}
     @media (prefers-reduced-motion: reduce){*{animation:none!important}}
@@ -15,30 +14,68 @@
       <rect width="4" height="4" fill="#20242a"/>
       <rect x="4" y="4" width="4" height="4" fill="#20242a"/>
     </pattern>
-    <path id="trackPath" d="M 200,480 C 130,480 100,430 130,390 C 155,355 210,350 250,370 C 290,390 300,330 350,310 C 400,290 450,320 500,330 C 560,340 600,300 660,300 C 720,300 740,350 800,360 C 860,370 900,330 960,330 C 1030,330 1100,360 1100,420 C 1100,470 1040,500 970,490 C 900,480 880,440 820,440 C 760,440 740,490 670,495 C 600,500 560,460 500,465 C 440,470 420,505 350,505 C 290,505 260,480 200,480 Z"/>
+    <path id="trackPath" d="M 205,373 C 205,348 215,328 240,323 C 265,318 278,338 288,360 C 298,380 312,393 328,376 C 342,360 350,340 372,340 C 400,340 480,356 580,368 C 680,380 760,380 820,383 C 870,386 898,376 902,400 C 906,424 878,436 856,450 C 838,466 832,493 818,508 C 800,524 758,524 738,512 C 700,496 665,508 625,508 C 585,508 575,486 545,482 C 512,478 495,502 462,507 C 430,512 405,493 375,498 C 340,503 295,493 262,476 C 235,460 222,443 214,426 C 218,414 224,406 216,396 C 210,388 204,382 205,373 Z"/>
     <g id="carRed">
-      <rect x="-24" y="-11" width="7" height="22" rx="1.5" fill="#20242a"/>
-      <rect x="-16" y="-12.5" width="9" height="5" rx="1" fill="#14171b"/>
-      <rect x="-16" y="7.5" width="9" height="5" rx="1" fill="#14171b"/>
-      <rect x="8" y="-12" width="8" height="5" rx="1" fill="#14171b"/>
-      <rect x="8" y="7" width="8" height="5" rx="1" fill="#14171b"/>
-      <path d="M -18,-5 L 8,-5 L 12,-3 L 26,0 L 12,3 L 8,5 L -18,5 Z" fill="#c1272d"/>
-      <rect x="-14" y="-4" width="13" height="8" fill="#8f1d22"/>
-      <circle cx="-4" cy="0" r="3.4" fill="#f2e8d5"/>
-      <circle cx="-4" cy="0" r="1.7" fill="#20242a"/>
-      <text x="-8.5" y="2.8" font-family="Courier New, monospace" font-size="7" font-weight="bold" fill="#f6efdd">1</text>
+      <rect x="-30" y="-14" width="5" height="28" rx="1" fill="#8f1d22"/>
+      <rect x="-30" y="-14" width="5" height="4" fill="#f2e8d5"/>
+      <rect x="-30" y="10" width="5" height="4" fill="#f2e8d5"/>
+      <rect x="-25" y="-8" width="4" height="16" fill="#20242a"/>
+      <rect x="-22" y="-14" width="8" height="5" rx="1" fill="#14171b"/>
+      <rect x="-22" y="9" width="8" height="5" rx="1" fill="#14171b"/>
+      <line x1="-18" y1="-9" x2="-10" y2="-4" stroke="#6b6252" stroke-width="1"/>
+      <line x1="-18" y1="9" x2="-10" y2="4" stroke="#6b6252" stroke-width="1"/>
+      <rect x="-21" y="-4.5" width="13" height="9" rx="2" fill="#f2e8d5"/>
+      <rect x="-21" y="-4.5" width="13" height="2" fill="#c1272d"/>
+      <text x="-14.5" y="3.5" font-family="Courier New, monospace" font-size="6.5" font-weight="bold" fill="#c1272d" text-anchor="middle">12</text>
+      <rect x="-8" y="-10" width="13" height="5" rx="1.5" fill="#c1272d"/>
+      <rect x="-8" y="5" width="13" height="5" rx="1.5" fill="#c1272d"/>
+      <rect x="3" y="-10" width="2" height="5" fill="#20242a"/>
+      <rect x="3" y="5" width="2" height="5" fill="#20242a"/>
+      <ellipse cx="0" cy="0" rx="4.5" ry="4" fill="#f2e8d5"/>
+      <circle cx="0" cy="0" r="3" fill="#ffd400"/>
+      <rect x="-3" y="-0.8" width="6" height="1.6" fill="#2e7d32"/>
+      <rect x="2" y="-7.5" width="3" height="2" fill="#20242a"/>
+      <rect x="2" y="5.5" width="3" height="2" fill="#20242a"/>
+      <line x1="14" y1="-9" x2="6" y2="-4" stroke="#6b6252" stroke-width="1"/>
+      <line x1="14" y1="9" x2="6" y2="4" stroke="#6b6252" stroke-width="1"/>
+      <rect x="10" y="-14" width="7" height="5" rx="1" fill="#14171b"/>
+      <rect x="10" y="9" width="7" height="5" rx="1" fill="#14171b"/>
+      <path d="M 5,-3 L 26,-1.2 L 30,0 L 26,1.2 L 5,3 Z" fill="#c1272d"/>
+      <path d="M 24,-1.2 L 30,0 L 24,1.2 Z" fill="#f2e8d5"/>
+      <rect x="28" y="-13" width="4" height="26" rx="1" fill="#c1272d"/>
+      <rect x="28" y="-13" width="4" height="4" fill="#f2e8d5"/>
+      <rect x="28" y="9" width="4" height="4" fill="#f2e8d5"/>
     </g>
     <g id="carBlue">
-      <rect x="-24" y="-11" width="7" height="22" rx="1.5" fill="#20242a"/>
-      <rect x="-16" y="-12.5" width="9" height="5" rx="1" fill="#14171b"/>
-      <rect x="-16" y="7.5" width="9" height="5" rx="1" fill="#14171b"/>
-      <rect x="8" y="-12" width="8" height="5" rx="1" fill="#14171b"/>
-      <rect x="8" y="7" width="8" height="5" rx="1" fill="#14171b"/>
-      <path d="M -18,-5 L 8,-5 L 12,-3 L 26,0 L 12,3 L 8,5 L -18,5 Z" fill="#1e3a5f"/>
-      <rect x="-14" y="-4" width="13" height="8" fill="#152a45"/>
-      <circle cx="-4" cy="0" r="3.4" fill="#f2e8d5"/>
-      <circle cx="-4" cy="0" r="1.7" fill="#20242a"/>
-      <text x="-8.5" y="2.8" font-family="Courier New, monospace" font-size="7" font-weight="bold" fill="#f6efdd">7</text>
+      <rect x="-30" y="-14" width="5" height="28" rx="1" fill="#1d4ed8"/>
+      <rect x="-30" y="-14" width="5" height="4" fill="#f2e8d5"/>
+      <rect x="-30" y="10" width="5" height="4" fill="#f2e8d5"/>
+      <rect x="-25" y="-8" width="4" height="16" fill="#20242a"/>
+      <rect x="-22" y="-14" width="8" height="5" rx="1" fill="#14171b"/>
+      <rect x="-22" y="9" width="8" height="5" rx="1" fill="#14171b"/>
+      <line x1="-18" y1="-9" x2="-10" y2="-4" stroke="#6b6252" stroke-width="1"/>
+      <line x1="-18" y1="9" x2="-10" y2="4" stroke="#6b6252" stroke-width="1"/>
+      <rect x="-21" y="-4.5" width="13" height="9" rx="2" fill="#f2e8d5"/>
+      <rect x="-21" y="-4.5" width="13" height="2" fill="#2563eb"/>
+      <text x="-14.5" y="3.5" font-family="Courier New, monospace" font-size="6.5" font-weight="bold" fill="#2563eb" text-anchor="middle">2</text>
+      <rect x="-8" y="-10" width="13" height="5" rx="1.5" fill="#2563eb"/>
+      <rect x="-8" y="5" width="13" height="5" rx="1.5" fill="#2563eb"/>
+      <rect x="3" y="-10" width="2" height="5" fill="#20242a"/>
+      <rect x="3" y="5" width="2" height="5" fill="#20242a"/>
+      <ellipse cx="0" cy="0" rx="4.5" ry="4" fill="#f2e8d5"/>
+      <circle cx="0" cy="0" r="3" fill="#f2e8d5"/>
+      <rect x="-3" y="-0.8" width="6" height="1.6" fill="#20242a"/>
+      <rect x="2" y="-7.5" width="3" height="2" fill="#20242a"/>
+      <rect x="2" y="5.5" width="3" height="2" fill="#20242a"/>
+      <line x1="14" y1="-9" x2="6" y2="-4" stroke="#6b6252" stroke-width="1"/>
+      <line x1="14" y1="9" x2="6" y2="4" stroke="#6b6252" stroke-width="1"/>
+      <rect x="10" y="-14" width="7" height="5" rx="1" fill="#14171b"/>
+      <rect x="10" y="9" width="7" height="5" rx="1" fill="#14171b"/>
+      <path d="M 5,-3 L 26,-1.2 L 30,0 L 26,1.2 L 5,3 Z" fill="#2563eb"/>
+      <path d="M 24,-1.2 L 30,0 L 24,1.2 Z" fill="#f2e8d5"/>
+      <rect x="28" y="-13" width="4" height="26" rx="1" fill="#2563eb"/>
+      <rect x="28" y="-13" width="4" height="4" fill="#f2e8d5"/>
+      <rect x="28" y="9" width="4" height="4" fill="#f2e8d5"/>
     </g>
   </defs>
 
@@ -46,39 +83,68 @@
   <rect x="12" y="12" width="1176" height="576" fill="none" stroke="#1e3a5f" stroke-width="3"/>
   <rect x="20" y="20" width="1160" height="560" fill="none" stroke="#c9a227" stroke-width="1.5"/>
 
-  <text x="60" y="52" font-family="Courier New, monospace" font-size="19" font-weight="bold" letter-spacing="2" fill="#1e3a5f">DRIVER 01 · BISMA RACING</text>
+  <text x="60" y="52" font-family="Courier New, monospace" font-size="19" font-weight="bold" letter-spacing="2" fill="#1e3a5f">DRIVER 12 · McLAREN MP4/4</text>
   <text x="600" y="52" font-family="Courier New, monospace" font-size="19" font-weight="bold" letter-spacing="2" fill="#1e3a5f" text-anchor="middle">MODE · GRAND PRIX</text>
   <text x="1140" y="52" font-family="Courier New, monospace" font-size="19" font-weight="bold" letter-spacing="2" fill="#1e3a5f" text-anchor="end">STATUS · ON TRACK</text>
 
-  <text x="600" y="108" font-family="Courier New, monospace" font-size="18" letter-spacing="3" fill="#6b6252" text-anchor="middle">DRIVER 1 · INFORMATICS ENGINEERING STUDENT</text>
+  <text x="600" y="108" font-family="Courier New, monospace" font-size="18" letter-spacing="3" fill="#6b6252" text-anchor="middle">DRIVER 12 · INFORMATICS ENGINEERING STUDENT</text>
   <text x="600" y="182" font-family="Arial Black, Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="1" fill="#1e3a5f" text-anchor="middle">RUBISMA BARUNA CAKRA</text>
   <rect x="330" y="198" width="540" height="6" fill="#c9a227"/>
   <text x="600" y="238" font-family="Verdana, Arial, sans-serif" font-size="22" fill="#33302a" text-anchor="middle">Informatics Engineering Student — Indonesia</text>
+  <text x="600" y="266" font-family="Courier New, monospace" font-size="17" font-style="italic" fill="#6b6252" text-anchor="middle">“Building, learning, and shipping — one project at a time.”</text>
 
-  <use href="#trackPath" xlink:href="#trackPath" fill="none" stroke="#4a7c43" stroke-width="88" stroke-linejoin="round"/>
+  <use href="#trackPath" xlink:href="#trackPath" fill="none" stroke="#4a7c43" stroke-width="80" stroke-linejoin="round"/>
   <use href="#trackPath" xlink:href="#trackPath" fill="none" stroke="#33383e" stroke-width="56" stroke-linejoin="round"/>
   <use href="#trackPath" xlink:href="#trackPath" fill="none" stroke="#f2e8d5" stroke-width="3" stroke-dasharray="14 12"/>
-
-  <rect x="580" y="452" width="10" height="56" fill="url(#checker)" stroke="#20242a" stroke-width="1"/>
+  <g font-family="Courier New, monospace" font-size="13" font-weight="bold" letter-spacing="1" fill="#6b6252">
+    <text x="140" y="300" text-anchor="middle">LA SOURCE</text>
+    <text x="320" y="435" text-anchor="middle">EAU ROUGE</text>
+    <text x="365" y="298" text-anchor="middle">RAIDILLON</text>
+    <text x="600" y="322" text-anchor="middle">KEMMEL</text>
+    <text x="880" y="348" text-anchor="middle">LES COMBES</text>
+    <text x="775" y="468" text-anchor="middle">BRUXELLES</text>
+    <text x="600" y="456" text-anchor="middle">POUHON</text>
+    <text x="470" y="458" text-anchor="middle">STAVELOT</text>
+    <text x="150" y="482" text-anchor="middle">BLANCHIMONT</text>
+    <text x="120" y="438" text-anchor="middle">BUS STOP</text>
+  </g>
+  <g font-family="Courier New, monospace" font-size="11" font-weight="bold" fill="#20242a">
+    <rect x="432" y="313" width="36" height="18" rx="9" fill="#c9a227"/><text x="450" y="326" text-anchor="middle">S1</text>
+    <rect x="682" y="453" width="36" height="18" rx="9" fill="#c9a227"/><text x="700" y="466" text-anchor="middle">S2</text>
+    <rect x="282" y="443" width="36" height="18" rx="9" fill="#c9a227"/><text x="300" y="456" text-anchor="middle">S3</text>
+    <rect x="702" y="313" width="44" height="18" rx="9" fill="#c9a227"/><text x="724" y="326" text-anchor="middle">DRS</text>
+    <rect x="120" y="331" width="44" height="18" rx="9" fill="#c9a227"/><text x="142" y="344" text-anchor="middle">DRS</text>
+  </g>
+  <g fill="#4a7c43">
+    <circle cx="400" cy="432" r="6"/><circle cx="500" cy="438" r="6"/><circle cx="600" cy="432" r="6"/><circle cx="740" cy="438" r="6"/><circle cx="800" cy="435" r="6"/>
+    <circle cx="950" cy="450" r="7"/><circle cx="980" cy="380" r="6"/><circle cx="150" cy="520" r="7"/><circle cx="500" cy="310" r="6"/><circle cx="700" cy="315" r="6"/><circle cx="920" cy="315" r="6"/>
+  </g>
   <g>
-    <line x1="566" y1="452" x2="566" y2="420" stroke="#20242a" stroke-width="2.5"/>
-    <rect x="566" y="420" width="24" height="14" fill="url(#checker)" stroke="#20242a" stroke-width="1" class="flagA">
-      
-    </rect>
-    <line x1="598" y1="452" x2="598" y2="420" stroke="#20242a" stroke-width="2.5"/>
-    <rect x="574" y="420" width="24" height="14" fill="url(#checker)" stroke="#20242a" stroke-width="1" class="flagB">
-      
-    </rect>
+    <rect x="118" y="368" width="46" height="12" fill="#e7dcc0" stroke="#1e3a5f" stroke-width="1.5"/>
+    <circle cx="128" cy="374" r="2.5" fill="#1e3a5f"/><circle cx="139" cy="374" r="2.5" fill="#1e3a5f"/><circle cx="150" cy="374" r="2.5" fill="#1e3a5f"/>
+    <rect x="118" y="388" width="46" height="12" fill="#e7dcc0" stroke="#1e3a5f" stroke-width="1.5"/>
+    <circle cx="128" cy="394" r="2.5" fill="#1e3a5f"/><circle cx="139" cy="394" r="2.5" fill="#1e3a5f"/><circle cx="150" cy="394" r="2.5" fill="#1e3a5f"/>
+    <rect x="232" y="368" width="8" height="48" fill="#33383e"/>
+    <line x1="236" y1="370" x2="236" y2="414" stroke="#f2e8d5" stroke-width="1.5" stroke-dasharray="6 5"/>
+    <text x="236" y="392" font-family="Courier New, monospace" font-size="8" font-weight="bold" fill="#f2e8d5" text-anchor="middle" transform="rotate(-90 236 392)">PIT</text>
   </g>
 
-  <use href="#carBlue" xlink:href="#carBlue" transform="translate(700,302) rotate(8)" class="carHeroBlue">
+  <rect x="177" y="380" width="56" height="10" fill="url(#checker)" stroke="#20242a" stroke-width="1"/>
+  <g>
+    <line x1="170" y1="380" x2="170" y2="352" stroke="#20242a" stroke-width="2.5"/>
+    <rect x="170" y="352" width="24" height="14" fill="url(#checker)" stroke="#20242a" stroke-width="1" class="flagA"/>
+    <line x1="240" y1="380" x2="240" y2="352" stroke="#20242a" stroke-width="2.5"/>
+    <rect x="216" y="352" width="24" height="14" fill="url(#checker)" stroke="#20242a" stroke-width="1" class="flagB"/>
+  </g>
+
+  <use href="#carBlue" xlink:href="#carBlue" transform="translate(620,519) rotate(180)" class="carHeroBlue">
     
   </use>
-  <use href="#carRed" xlink:href="#carRed" transform="translate(520,480) rotate(10)" class="carHeroRed">
+  <use href="#carRed" xlink:href="#carRed" transform="translate(600,382) rotate(3)" class="carHeroRed">
     
   </use>
 
   <text x="60" y="576" font-family="Courier New, monospace" font-size="16" font-weight="bold" letter-spacing="2" fill="#1e3a5f">SEASON 2025</text>
-  <text x="600" y="576" font-family="Courier New, monospace" font-size="16" letter-spacing="2" fill="#6b6252" text-anchor="middle">RETRO GP · INFORMATICS PORTFOLIO</text>
+  <text x="600" y="576" font-family="Courier New, monospace" font-size="16" letter-spacing="2" fill="#6b6252" text-anchor="middle">SPA-FRANCORCHAMPS · 7.004 KM · 19 TURNS</text>
   <text x="1140" y="576" font-family="Courier New, monospace" font-size="16" font-weight="bold" letter-spacing="2" fill="#1e3a5f" text-anchor="end">EST. 2025</text>
 </svg>
