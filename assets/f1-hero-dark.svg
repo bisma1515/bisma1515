@@ -1,9 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Rubisma Baruna Cakra — Informatics Engineering Student, Retro F1 profile, Senna McLaren MP4/4 at Spa-Francorchamps">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-label="Rubisma Baruna Cakra — Informatics Engineering Student, Retro F1 profile, Senna McLaren MP4/4 at Spa-Francorchamps">
   <style>
-    @keyframes heroRed{0.0%{transform:translate(205.0px,373.0px) rotate(-90.0deg)}1.1%{transform:translate(207.0px,355.0px) rotate(-76.0deg)}2.2%{transform:translate(214.5px,338.4px) rotate(-53.7deg)}3.3%{transform:translate(228.2px,326.9px) rotate(-26.5deg)}4.4%{transform:translate(245.4px,322.3px) rotate(-3.4deg)}5.6%{transform:translate(263.0px,326.4px) rotate(30.3deg)}6.7%{transform:translate(276.2px,338.9px) rotate(53.7deg)}7.8%{transform:translate(285.4px,354.4px) rotate(63.8deg)}8.9%{transform:translate(293.9px,370.2px) rotate(55.5deg)}10.0%{transform:translate(307.2px,382.6px) rotate(23.4deg)}11.1%{transform:translate(324.0px,379.7px) rotate(-37.6deg)}12.2%{transform:translate(335.8px,366.1px) rotate(-53.3deg)}13.3%{transform:translate(347.2px,351.8px) rotate(-46.9deg)}14.4%{transform:translate(361.9px,341.6px) rotate(-18.9deg)}15.6%{transform:translate(379.7px,340.3px) rotate(3.9deg)}16.7%{transform:translate(397.7px,342.1px) rotate(7.0deg)}17.8%{transform:translate(416.4px,344.6px) rotate(8.1deg)}18.9%{transform:translate(434.4px,347.3px) rotate(8.6deg)}20.0%{transform:translate(452.3px,350.0px) rotate(8.7deg)}21.1%{transform:translate(469.3px,352.6px) rotate(8.7deg)}22.2%{transform:translate(487.4px,355.3px) rotate(8.5deg)}23.3%{transform:translate(505.3px,358.0px) rotate(8.3deg)}24.4%{transform:translate(524.0px,360.7px) rotate(8.0deg)}25.6%{transform:translate(542.1px,363.2px) rotate(7.7deg)}26.7%{transform:translate(559.3px,365.4px) rotate(7.3deg)}27.8%{transform:translate(577.0px,367.6px) rotate(6.9deg)}28.9%{transform:translate(596.3px,369.9px) rotate(6.3deg)}30.0%{transform:translate(613.7px,371.7px) rotate(5.7deg)}31.1%{transform:translate(632.1px,373.4px) rotate(5.0deg)}32.2%{transform:translate(649.9px,374.9px) rotate(4.5deg)}33.3%{transform:translate(668.5px,376.2px) rotate(3.9deg)}34.4%{transform:translate(686.6px,377.4px) rotate(3.4deg)}35.6%{transform:translate(704.1px,378.3px) rotate(2.9deg)}36.7%{transform:translate(722.1px,379.2px) rotate(2.5deg)}37.8%{transform:translate(740.7px,380.0px) rotate(2.2deg)}38.9%{transform:translate(758.4px,380.6px) rotate(2.0deg)}40.0%{transform:translate(776.5px,381.3px) rotate(2.0deg)}41.1%{transform:translate(794.6px,381.9px) rotate(2.2deg)}42.2%{transform:translate(812.7px,382.7px) rotate(2.6deg)}43.3%{transform:translate(831.6px,383.5px) rotate(1.5deg)}44.4%{transform:translate(849.2px,383.6px) rotate(-0.6deg)}45.6%{transform:translate(867.4px,383.4px) rotate(-0.2deg)}46.7%{transform:translate(885.5px,384.4px) rotate(10.2deg)}47.8%{transform:translate(900.2px,394.0px) rotate(64.6deg)}48.9%{transform:translate(901.3px,411.9px) rotate(107.3deg)}50.0%{transform:translate(891.2px,426.6px) rotate(137.2deg)}51.1%{transform:translate(876.7px,437.4px) rotate(147.5deg)}52.2%{transform:translate(861.0px,446.9px) rotate(148.7deg)}53.3%{transform:translate(847.8px,459.0px) rotate(127.2deg)}54.4%{transform:translate(838.2px,474.3px) rotate(118.4deg)}55.6%{transform:translate(829.8px,490.4px) rotate(118.2deg)}56.7%{transform:translate(820.0px,505.7px) rotate(129.4deg)}57.8%{transform:translate(805.1px,515.6px) rotate(158.8deg)}58.9%{transform:translate(787.4px,519.8px) rotate(173.0deg)}60.0%{transform:translate(769.6px,520.4px) rotate(183.3deg)}61.1%{transform:translate(751.5px,517.5px) rotate(195.3deg)}62.2%{transform:translate(734.6px,510.6px) rotate(200.8deg)}63.3%{transform:translate(717.2px,505.7px) rotate(190.7deg)}64.4%{transform:translate(699.4px,503.8px) rotate(182.2deg)}65.6%{transform:translate(681.1px,504.1px) rotate(176.7deg)}66.7%{transform:translate(663.3px,505.5px) rotate(174.6deg)}67.8%{transform:translate(645.0px,507.2px) rotate(175.7deg)}68.9%{transform:translate(626.8px,508.0px) rotate(179.5deg)}70.0%{transform:translate(608.9px,506.6px) rotate(190.1deg)}71.1%{transform:translate(591.5px,501.5px) rotate(202.9deg)}72.2%{transform:translate(575.3px,493.2px) rotate(208.7deg)}73.3%{transform:translate(558.8px,485.4px) rotate(200.0deg)}74.4%{transform:translate(541.1px,481.7px) rotate(183.3deg)}75.6%{transform:translate(523.2px,483.4px) rotate(165.7deg)}76.7%{transform:translate(506.1px,489.9px) rotate(154.6deg)}77.8%{transform:translate(489.8px,497.9px) rotate(154.6deg)}78.9%{transform:translate(473.2px,504.5px) rotate(163.3deg)}80.0%{transform:translate(455.4px,507.7px) rotate(176.5deg)}81.1%{transform:translate(437.4px,506.7px) rotate(188.7deg)}82.2%{transform:translate(419.4px,502.9px) rotate(194.0deg)}83.3%{transform:translate(401.8px,498.8px) rotate(190.6deg)}84.4%{transform:translate(383.9px,497.2px) rotate(178.7deg)}85.6%{transform:translate(365.9px,499.0px) rotate(176.1deg)}86.7%{transform:translate(347.8px,499.1px) rotate(182.8deg)}87.8%{transform:translate(329.6px,497.3px) rotate(188.2deg)}88.9%{transform:translate(311.8px,494.0px) rotate(193.0deg)}90.0%{transform:translate(294.3px,489.2px) rotate(197.5deg)}91.1%{transform:translate(277.0px,482.9px) rotate(202.3deg)}92.2%{transform:translate(260.8px,475.3px) rotate(211.1deg)}93.3%{transform:translate(245.8px,465.1px) rotate(217.8deg)}94.4%{transform:translate(232.3px,452.9px) rotate(226.6deg)}95.6%{transform:translate(221.1px,438.7px) rotate(236.8deg)}96.7%{transform:translate(215.2px,422.5px) rotate(290.6deg)}97.8%{transform:translate(219.9px,405.2px) rotate(265.8deg)}98.9%{transform:translate(211.1px,389.6px) rotate(233.1deg)}100.0%{transform:translate(205.0px,373.0px) rotate(270.0deg)}}
+    @keyframes heroRed{0.0%{transform:translate(205.0px,373.0px) rotate(-90.0deg) scale(1.3)}1.1%{transform:translate(207.0px,355.0px) rotate(-76.0deg) scale(1.3)}2.2%{transform:translate(214.4px,338.7px) rotate(-54.1deg) scale(1.3)}3.3%{transform:translate(227.9px,327.1px) rotate(-27.0deg) scale(1.3)}4.4%{transform:translate(245.4px,322.3px) rotate(-3.4deg) scale(1.3)}5.6%{transform:translate(262.8px,326.2px) rotate(29.8deg) scale(1.3)}6.7%{transform:translate(276.0px,338.6px) rotate(53.4deg) scale(1.3)}7.8%{transform:translate(285.2px,354.1px) rotate(63.7deg) scale(1.3)}8.9%{transform:translate(293.8px,370.0px) rotate(55.8deg) scale(1.3)}10.0%{transform:translate(306.8px,382.4px) rotate(24.8deg) scale(1.3)}11.1%{transform:translate(323.7px,379.9px) rotate(-37.0deg) scale(1.3)}12.2%{transform:translate(335.7px,366.4px) rotate(-53.3deg) scale(1.3)}13.3%{transform:translate(346.8px,352.2px) rotate(-47.4deg) scale(1.3)}14.4%{transform:translate(361.4px,341.8px) rotate(-20.0deg) scale(1.3)}15.6%{transform:translate(379.2px,340.3px) rotate(3.7deg) scale(1.3)}16.7%{transform:translate(397.0px,342.0px) rotate(6.9deg) scale(1.3)}17.8%{transform:translate(415.6px,344.5px) rotate(8.1deg) scale(1.3)}18.9%{transform:translate(433.4px,347.1px) rotate(8.6deg) scale(1.3)}20.0%{transform:translate(451.2px,349.8px) rotate(8.7deg) scale(1.3)}21.1%{transform:translate(469.3px,352.6px) rotate(8.7deg) scale(1.3)}22.2%{transform:translate(487.4px,355.3px) rotate(8.5deg) scale(1.3)}23.3%{transform:translate(505.3px,358.0px) rotate(8.3deg) scale(1.3)}24.4%{transform:translate(522.7px,360.5px) rotate(8.0deg) scale(1.3)}25.6%{transform:translate(540.7px,363.0px) rotate(7.7deg) scale(1.3)}26.7%{transform:translate(557.9px,365.2px) rotate(7.3deg) scale(1.3)}27.8%{transform:translate(577.0px,367.6px) rotate(6.9deg) scale(1.3)}28.9%{transform:translate(594.8px,369.7px) rotate(6.3deg) scale(1.3)}30.0%{transform:translate(612.3px,371.5px) rotate(5.7deg) scale(1.3)}31.1%{transform:translate(630.7px,373.3px) rotate(5.1deg) scale(1.3)}32.2%{transform:translate(648.5px,374.8px) rotate(4.5deg) scale(1.3)}33.3%{transform:translate(667.2px,376.1px) rotate(3.9deg) scale(1.3)}34.4%{transform:translate(684.1px,377.2px) rotate(3.4deg) scale(1.3)}35.6%{transform:translate(702.9px,378.3px) rotate(3.0deg) scale(1.3)}36.7%{transform:translate(721.0px,379.1px) rotate(2.6deg) scale(1.3)}37.8%{transform:translate(738.4px,379.9px) rotate(2.3deg) scale(1.3)}38.9%{transform:translate(757.3px,380.6px) rotate(2.0deg) scale(1.3)}40.0%{transform:translate(775.4px,381.2px) rotate(2.0deg) scale(1.3)}41.1%{transform:translate(793.6px,381.9px) rotate(2.1deg) scale(1.3)}42.2%{transform:translate(810.9px,382.6px) rotate(2.5deg) scale(1.3)}43.3%{transform:translate(829.5px,383.4px) rotate(1.8deg) scale(1.3)}44.4%{transform:translate(847.3px,383.6px) rotate(-0.4deg) scale(1.3)}45.6%{transform:translate(865.4px,383.4px) rotate(-0.5deg) scale(1.3)}46.7%{transform:translate(883.7px,384.2px) rotate(8.1deg) scale(1.3)}47.8%{transform:translate(899.2px,392.3px) rotate(57.4deg) scale(1.3)}48.9%{transform:translate(901.8px,409.7px) rotate(102.1deg) scale(1.3)}50.0%{transform:translate(892.7px,425.2px) rotate(135.0deg) scale(1.3)}51.1%{transform:translate(878.4px,436.3px) rotate(146.9deg) scale(1.3)}52.2%{transform:translate(863.1px,445.6px) rotate(149.0deg) scale(1.3)}53.3%{transform:translate(849.3px,457.0px) rotate(129.2deg) scale(1.3)}54.4%{transform:translate(839.4px,472.1px) rotate(119.1deg) scale(1.3)}55.6%{transform:translate(830.9px,488.2px) rotate(117.7deg) scale(1.3)}56.7%{transform:translate(821.6px,503.7px) rotate(126.9deg) scale(1.3)}57.8%{transform:translate(807.3px,514.6px) rotate(156.3deg) scale(1.3)}58.9%{transform:translate(790.1px,519.5px) rotate(171.2deg) scale(1.3)}60.0%{transform:translate(771.9px,520.5px) rotate(182.0deg) scale(1.3)}61.1%{transform:translate(753.9px,518.1px) rotate(193.4deg) scale(1.3)}62.2%{transform:translate(737.4px,511.8px) rotate(202.5deg) scale(1.3)}63.3%{transform:translate(720.0px,506.3px) rotate(192.2deg) scale(1.3)}64.4%{transform:translate(702.2px,503.9px) rotate(183.4deg) scale(1.3)}65.6%{transform:translate(683.9px,503.9px) rotate(177.3deg) scale(1.3)}66.7%{transform:translate(666.1px,505.3px) rotate(174.7deg) scale(1.3)}67.8%{transform:translate(647.9px,506.9px) rotate(175.3deg) scale(1.3)}68.9%{transform:translate(629.8px,507.9px) rotate(178.7deg) scale(1.3)}70.0%{transform:translate(611.8px,507.1px) rotate(188.0deg) scale(1.3)}71.1%{transform:translate(594.2px,502.6px) rotate(201.1deg) scale(1.3)}72.2%{transform:translate(577.9px,494.7px) rotate(208.7deg) scale(1.3)}73.3%{transform:translate(561.7px,486.5px) rotate(202.4deg) scale(1.3)}74.4%{transform:translate(544.5px,481.9px) rotate(186.5deg) scale(1.3)}75.6%{transform:translate(526.4px,482.7px) rotate(168.8deg) scale(1.3)}76.7%{transform:translate(509.1px,488.5px) rotate(155.8deg) scale(1.3)}77.8%{transform:translate(492.9px,496.4px) rotate(153.8deg) scale(1.3)}78.9%{transform:translate(476.3px,503.5px) rotate(161.3deg) scale(1.3)}80.0%{transform:translate(458.7px,507.4px) rotate(173.9deg) scale(1.3)}81.1%{transform:translate(440.4px,507.2px) rotate(187.0deg) scale(1.3)}82.2%{transform:translate(422.8px,503.7px) rotate(193.6deg) scale(1.3)}83.3%{transform:translate(405.2px,499.5px) rotate(192.0deg) scale(1.3)}84.4%{transform:translate(387.3px,497.2px) rotate(181.5deg) scale(1.3)}85.6%{transform:translate(369.1px,498.7px) rotate(174.7deg) scale(1.3)}86.7%{transform:translate(351.3px,499.2px) rotate(181.6deg) scale(1.3)}87.8%{transform:translate(333.2px,497.8px) rotate(187.2deg) scale(1.3)}88.9%{transform:translate(315.4px,494.8px) rotate(192.1deg) scale(1.3)}90.0%{transform:translate(297.8px,490.3px) rotate(196.6deg) scale(1.3)}91.1%{transform:translate(280.9px,484.5px) rotate(201.2deg) scale(1.3)}92.2%{transform:translate(264.0px,477.0px) rotate(206.5deg) scale(1.3)}93.3%{transform:translate(249.1px,467.5px) rotate(216.1deg) scale(1.3)}94.4%{transform:translate(235.0px,455.6px) rotate(224.5deg) scale(1.3)}95.6%{transform:translate(223.3px,442.0px) rotate(234.5deg) scale(1.3)}96.7%{transform:translate(214.2px,426.5px) rotate(244.5deg) scale(1.3)}97.8%{transform:translate(210.0px,408.8px) rotate(258.1deg) scale(1.3)}98.9%{transform:translate(206.8px,390.9px) rotate(261.9deg) scale(1.3)}100.0%{transform:translate(205.0px,373.0px) rotate(270.0deg) scale(1.3)}}
     @keyframes flagWave{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+    @keyframes lapCycle{0%{opacity:1}30%{opacity:1}33.4%{opacity:0}100%{opacity:0}}
     .carHeroRed{animation:heroRed 20s linear infinite}
-    .carHeroBlue{animation:heroRed 20s linear infinite;animation-delay:-10s}
+    .carHeroBlue{animation:heroRed 14s linear infinite;animation-delay:-7s}
+    .carHeroYellow{animation:heroRed 26s linear infinite;animation-delay:-17s}
+    .lap1{animation:lapCycle 9s linear infinite}
+    .lap2{animation:lapCycle 9s linear infinite;animation-delay:-3s}
+    .lap3{animation:lapCycle 9s linear infinite;animation-delay:-6s}
     .flagA{animation:flagWave 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:0% 100%}
     .flagB{animation:flagWave 1.6s ease-in-out infinite;animation-delay:-.8s;transform-box:fill-box;transform-origin:100% 100%}
     @media (prefers-reduced-motion: reduce){*{animation:none!important}}
@@ -14,7 +19,7 @@
       <rect width="4" height="4" fill="#0d1117"/>
       <rect x="4" y="4" width="4" height="4" fill="#0d1117"/>
     </pattern>
-    <path id="trackPath" d="M 205,373 C 205,348 215,328 240,323 C 265,318 278,338 288,360 C 298,380 312,393 328,376 C 342,360 350,340 372,340 C 400,340 480,356 580,368 C 680,380 760,380 820,383 C 870,386 898,376 902,400 C 906,424 878,436 856,450 C 838,466 832,493 818,508 C 800,524 758,524 738,512 C 700,496 665,508 625,508 C 585,508 575,486 545,482 C 512,478 495,502 462,507 C 430,512 405,493 375,498 C 340,503 295,493 262,476 C 235,460 222,443 214,426 C 218,414 224,406 216,396 C 210,388 204,382 205,373 Z"/>
+    <path id="trackPath" d="M 205,373 C 205,348 215,328 240,323 C 265,318 278,338 288,360 C 298,380 312,393 328,376 C 342,360 350,340 372,340 C 400,340 480,356 580,368 C 680,380 760,380 820,383 C 870,386 898,376 902,400 C 906,424 878,436 856,450 C 838,466 832,493 818,508 C 800,524 758,524 738,512 C 700,496 665,508 625,508 C 585,508 575,486 545,482 C 512,478 495,502 462,507 C 430,512 405,493 375,498 C 340,503 295,493 262,476 C 235,460 222,443 214,426 C 210,410 206,392 205,373 Z"/>
     <g id="carRed">
       <rect x="-30" y="-14" width="5" height="28" rx="1" fill="#da3633"/>
       <rect x="-30" y="-14" width="5" height="4" fill="#e6edf3"/>
@@ -77,18 +82,52 @@
       <rect x="28" y="-13" width="4" height="4" fill="#e6edf3"/>
       <rect x="28" y="9" width="4" height="4" fill="#e6edf3"/>
     </g>
+    <g id="carYellow">
+      <rect x="-30" y="-14" width="5" height="28" rx="1" fill="#d29922"/>
+      <rect x="-30" y="-14" width="5" height="4" fill="#e6edf3"/>
+      <rect x="-30" y="10" width="5" height="4" fill="#e6edf3"/>
+      <rect x="-25" y="-8" width="4" height="16" fill="#20242a"/>
+      <rect x="-22" y="-14" width="8" height="5" rx="1" fill="#14171b"/>
+      <rect x="-22" y="9" width="8" height="5" rx="1" fill="#14171b"/>
+      <line x1="-18" y1="-9" x2="-10" y2="-4" stroke="#8b949e" stroke-width="1"/>
+      <line x1="-18" y1="9" x2="-10" y2="4" stroke="#8b949e" stroke-width="1"/>
+      <rect x="-21" y="-4.5" width="13" height="9" rx="2" fill="#e6edf3"/>
+      <rect x="-21" y="-4.5" width="13" height="2" fill="#facc15"/>
+      <text x="-14.5" y="3.5" font-family="Courier New, monospace" font-size="6.5" font-weight="bold" fill="#d29922" text-anchor="middle">5</text>
+      <rect x="-8" y="-10" width="13" height="5" rx="1.5" fill="#facc15"/>
+      <rect x="-8" y="5" width="13" height="5" rx="1.5" fill="#facc15"/>
+      <rect x="3" y="-10" width="2" height="5" fill="#20242a"/>
+      <rect x="3" y="5" width="2" height="5" fill="#20242a"/>
+      <ellipse cx="0" cy="0" rx="4.5" ry="4" fill="#e6edf3"/>
+      <circle cx="0" cy="0" r="3" fill="#f85149"/>
+      <rect x="-3" y="-0.8" width="6" height="1.6" fill="#e6edf3"/>
+      <rect x="2" y="-7.5" width="3" height="2" fill="#20242a"/>
+      <rect x="2" y="5.5" width="3" height="2" fill="#20242a"/>
+      <line x1="14" y1="-9" x2="6" y2="-4" stroke="#8b949e" stroke-width="1"/>
+      <line x1="14" y1="9" x2="6" y2="4" stroke="#8b949e" stroke-width="1"/>
+      <rect x="10" y="-14" width="7" height="5" rx="1" fill="#14171b"/>
+      <rect x="10" y="9" width="7" height="5" rx="1" fill="#14171b"/>
+      <path d="M 5,-3 L 26,-1.2 L 30,0 L 26,1.2 L 5,3 Z" fill="#facc15"/>
+      <path d="M 24,-1.2 L 30,0 L 24,1.2 Z" fill="#e6edf3"/>
+      <rect x="28" y="-13" width="4" height="26" rx="1" fill="#facc15"/>
+      <rect x="28" y="-13" width="4" height="4" fill="#e6edf3"/>
+      <rect x="28" y="9" width="4" height="4" fill="#e6edf3"/>
+    </g>
   </defs>
 
 
   <text x="60" y="52" font-family="Courier New, monospace" font-size="19" font-weight="bold" letter-spacing="2" fill="#e6edf3">DRIVER 12 · McLAREN MP4/4</text>
-  <text x="600" y="52" font-family="Courier New, monospace" font-size="19" font-weight="bold" letter-spacing="2" fill="#e6edf3" text-anchor="middle">MODE · GRAND PRIX</text>
+  <text x="600" y="52" font-family="Courier New, monospace" font-size="19" font-weight="bold" letter-spacing="2" fill="#e6edf3" text-anchor="middle">MODE · RACE DUEL</text>
   <text x="1140" y="52" font-family="Courier New, monospace" font-size="19" font-weight="bold" letter-spacing="2" fill="#e6edf3" text-anchor="end">STATUS · ON TRACK</text>
+  <text x="1130" y="100" font-family="Courier New, monospace" font-size="16" font-weight="bold" letter-spacing="2" fill="#8b949e" text-anchor="end" class="lap1">LAP 1/44</text>
+  <text x="1130" y="100" font-family="Courier New, monospace" font-size="16" font-weight="bold" letter-spacing="2" fill="#8b949e" text-anchor="end" class="lap2">LAP 2/44</text>
+  <text x="1130" y="100" font-family="Courier New, monospace" font-size="16" font-weight="bold" letter-spacing="2" fill="#8b949e" text-anchor="end" class="lap3">LAP 3/44</text>
 
   <text x="600" y="108" font-family="Courier New, monospace" font-size="18" letter-spacing="3" fill="#8b949e" text-anchor="middle">DRIVER 12 · INFORMATICS ENGINEERING STUDENT</text>
   <text x="600" y="182" font-family="Arial Black, Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="1" fill="#e6edf3" text-anchor="middle">RUBISMA BARUNA CAKRA</text>
   <rect x="330" y="198" width="540" height="6" fill="#d29922"/>
   <text x="600" y="238" font-family="Verdana, Arial, sans-serif" font-size="22" fill="#c9d1d9" text-anchor="middle">Informatics Engineering Student — Indonesia</text>
-  <text x="600" y="266" font-family="Courier New, monospace" font-size="17" font-style="italic" fill="#8b949e" text-anchor="middle">“Building, learning, and shipping — one project at a time.”</text>
+  <text x="600" y="266" font-family="Courier New, monospace" font-size="17" font-style="italic" fill="#8b949e" text-anchor="middle">“Senna vs the field — one lap at a time.”</text>
 
   <use href="#trackPath" xlink:href="#trackPath" fill="none" stroke="#2ea043" stroke-width="80" stroke-linejoin="round"/>
   <use href="#trackPath" xlink:href="#trackPath" fill="none" stroke="#30363d" stroke-width="56" stroke-linejoin="round"/>
@@ -96,14 +135,10 @@
   <g font-family="Courier New, monospace" font-size="13" font-weight="bold" letter-spacing="1" fill="#8b949e">
     <text x="140" y="300" text-anchor="middle">LA SOURCE</text>
     <text x="320" y="435" text-anchor="middle">EAU ROUGE</text>
-    <text x="365" y="298" text-anchor="middle">RAIDILLON</text>
     <text x="600" y="322" text-anchor="middle">KEMMEL</text>
     <text x="880" y="348" text-anchor="middle">LES COMBES</text>
-    <text x="775" y="468" text-anchor="middle">BRUXELLES</text>
     <text x="600" y="456" text-anchor="middle">POUHON</text>
-    <text x="470" y="458" text-anchor="middle">STAVELOT</text>
     <text x="150" y="482" text-anchor="middle">BLANCHIMONT</text>
-    <text x="120" y="438" text-anchor="middle">BUS STOP</text>
   </g>
   <g font-family="Courier New, monospace" font-size="11" font-weight="bold" fill="#20242a">
     <rect x="432" y="313" width="36" height="18" rx="9" fill="#d29922"/><text x="450" y="326" text-anchor="middle">S1</text>
@@ -125,6 +160,39 @@
     <line x1="236" y1="370" x2="236" y2="414" stroke="#e6edf3" stroke-width="1.5" stroke-dasharray="6 5"/>
     <text x="236" y="392" font-family="Courier New, monospace" font-size="8" font-weight="bold" fill="#e6edf3" text-anchor="middle" transform="rotate(-90 236 392)">PIT</text>
   </g>
+  <g>
+    <g stroke="#d29922" stroke-width="2.5" stroke-linecap="round">
+      <line x1="1090" y1="118" x2="1090" y2="110"/><line x1="1090" y1="172" x2="1090" y2="180"/>
+      <line x1="1063" y1="145" x2="1055" y2="145"/><line x1="1117" y1="145" x2="1125" y2="145"/>
+      <line x1="1071" y1="126" x2="1065" y2="120"/><line x1="1109" y1="126" x2="1115" y2="120"/>
+      <line x1="1071" y1="164" x2="1065" y2="170"/><line x1="1109" y1="164" x2="1115" y2="170"/>
+    </g>
+    <circle cx="1090" cy="145" r="16" fill="#d29922"/>
+    <g fill="#8b949e">
+      <ellipse cx="980" cy="190" rx="26" ry="10"/><ellipse cx="995" cy="184" rx="18" ry="9"/><ellipse cx="965" cy="186" rx="14" ry="8"/>
+      <ellipse cx="85" cy="175" rx="24" ry="9"/><ellipse cx="100" cy="169" rx="16" ry="8"/><ellipse cx="70" cy="171" rx="13" ry="7"/>
+    </g>
+    <g stroke="#8b949e" stroke-width="2" fill="none" stroke-linecap="round">
+      <path d="M 300,120 q 6,-7 12,0 q 6,-7 12,0"/>
+      <path d="M 950,120 q 6,-7 12,0 q 6,-7 12,0"/>
+      <path d="M 880,140 q 6,-7 12,0 q 6,-7 12,0"/>
+    </g>
+    <g fill="#2ea043">
+      <circle cx="1000" cy="250" r="6"/><circle cx="1030" cy="280" r="7"/><circle cx="960" cy="280" r="6"/><circle cx="1055" cy="245" r="6"/><circle cx="990" cy="305" r="6"/>
+    </g>
+    <g>
+      <rect x="1000" y="515" width="24" height="18" fill="#21262d" stroke="#30363d" stroke-width="1.5"/>
+      <polygon points="998,515 1012,503 1026,515" fill="#f85149"/>
+      <rect x="1040" y="528" width="24" height="18" fill="#21262d" stroke="#30363d" stroke-width="1.5"/>
+      <polygon points="1038,528 1052,516 1066,528" fill="#f85149"/>
+      <rect x="1085" y="510" width="24" height="18" fill="#21262d" stroke="#30363d" stroke-width="1.5"/>
+      <polygon points="1083,510 1097,498 1111,510" fill="#f85149"/>
+      <rect x="1120" y="495" width="20" height="26" fill="#21262d" stroke="#30363d" stroke-width="1.5"/>
+      <polygon points="1118,495 1130,482 1142,495" fill="#f85149"/>
+      <line x1="1130" y1="482" x2="1130" y2="474" stroke="#30363d" stroke-width="2"/>
+      <line x1="1126" y1="478" x2="1134" y2="478" stroke="#30363d" stroke-width="2"/>
+    </g>
+  </g>
 
   <rect x="177" y="380" width="56" height="10" fill="url(#checker)" stroke="#20242a" stroke-width="1"/>
   <g>
@@ -134,14 +202,25 @@
     <rect x="216" y="352" width="24" height="14" fill="url(#checker)" stroke="#20242a" stroke-width="1" class="flagB"/>
   </g>
 
-  <use href="#carBlue" xlink:href="#carBlue" transform="translate(620,519) rotate(180)" class="carHeroBlue">
+  <use href="#carBlue" xlink:href="#carBlue" transform="translate(620,519) rotate(180) scale(1.3)" class="carHeroBlue">
     
   </use>
-  <use href="#carRed" xlink:href="#carRed" transform="translate(600,382) rotate(3)" class="carHeroRed">
+  <use href="#carYellow" xlink:href="#carYellow" class="carHeroYellow" transform="translate(450,368) rotate(3) scale(1.3)"/>
+  <use href="#carRed" xlink:href="#carRed" transform="translate(600,382) rotate(3) scale(1.3)" class="carHeroRed">
     
   </use>
 
   <text x="60" y="576" font-family="Courier New, monospace" font-size="16" font-weight="bold" letter-spacing="2" fill="#e6edf3">SEASON 2025</text>
   <text x="600" y="576" font-family="Courier New, monospace" font-size="16" letter-spacing="2" fill="#8b949e" text-anchor="middle">SPA-FRANCORCHAMPS · 7.004 KM · 19 TURNS</text>
   <text x="1140" y="576" font-family="Courier New, monospace" font-size="16" font-weight="bold" letter-spacing="2" fill="#e6edf3" text-anchor="end">EST. 2025</text>
+  <text x="600" y="593" font-family="Courier New, monospace" font-size="12" font-weight="bold" letter-spacing="2" fill="#8b949e" text-anchor="middle">RETRO GRID · 1988</text>
+  <rect x="80" y="600" width="1040" height="20" fill="#21262d" stroke="#30363d" stroke-width="1.5"/>
+  <g><circle cx="92" cy="607" r="2.5" fill="#f85149"/><circle cx="112" cy="607" r="2.5" fill="#60a5fa"/><circle cx="132" cy="607" r="2.5" fill="#facc15"/><circle cx="152" cy="607" r="2.5" fill="#3fb950"/><circle cx="172" cy="607" r="2.5" fill="#e6edf3"/><circle cx="192" cy="607" r="2.5" fill="#f85149"/><circle cx="212" cy="607" r="2.5" fill="#60a5fa"/><circle cx="232" cy="607" r="2.5" fill="#facc15"/><circle cx="252" cy="607" r="2.5" fill="#3fb950"/><circle cx="272" cy="607" r="2.5" fill="#e6edf3"/><circle cx="292" cy="607" r="2.5" fill="#f85149"/><circle cx="312" cy="607" r="2.5" fill="#60a5fa"/><circle cx="332" cy="607" r="2.5" fill="#facc15"/><circle cx="352" cy="607" r="2.5" fill="#3fb950"/><circle cx="372" cy="607" r="2.5" fill="#e6edf3"/><circle cx="392" cy="607" r="2.5" fill="#f85149"/><circle cx="412" cy="607" r="2.5" fill="#60a5fa"/><circle cx="432" cy="607" r="2.5" fill="#facc15"/><circle cx="452" cy="607" r="2.5" fill="#3fb950"/><circle cx="472" cy="607" r="2.5" fill="#e6edf3"/><circle cx="492" cy="607" r="2.5" fill="#f85149"/><circle cx="512" cy="607" r="2.5" fill="#60a5fa"/><circle cx="532" cy="607" r="2.5" fill="#facc15"/><circle cx="552" cy="607" r="2.5" fill="#3fb950"/><circle cx="572" cy="607" r="2.5" fill="#e6edf3"/><circle cx="592" cy="607" r="2.5" fill="#f85149"/><circle cx="612" cy="607" r="2.5" fill="#60a5fa"/><circle cx="632" cy="607" r="2.5" fill="#facc15"/><circle cx="652" cy="607" r="2.5" fill="#3fb950"/><circle cx="672" cy="607" r="2.5" fill="#e6edf3"/><circle cx="692" cy="607" r="2.5" fill="#f85149"/><circle cx="712" cy="607" r="2.5" fill="#60a5fa"/><circle cx="732" cy="607" r="2.5" fill="#facc15"/><circle cx="752" cy="607" r="2.5" fill="#3fb950"/><circle cx="772" cy="607" r="2.5" fill="#e6edf3"/><circle cx="792" cy="607" r="2.5" fill="#f85149"/><circle cx="812" cy="607" r="2.5" fill="#60a5fa"/><circle cx="832" cy="607" r="2.5" fill="#facc15"/><circle cx="852" cy="607" r="2.5" fill="#3fb950"/><circle cx="872" cy="607" r="2.5" fill="#e6edf3"/><circle cx="892" cy="607" r="2.5" fill="#f85149"/><circle cx="912" cy="607" r="2.5" fill="#60a5fa"/><circle cx="932" cy="607" r="2.5" fill="#facc15"/><circle cx="952" cy="607" r="2.5" fill="#3fb950"/><circle cx="972" cy="607" r="2.5" fill="#e6edf3"/><circle cx="992" cy="607" r="2.5" fill="#f85149"/><circle cx="1012" cy="607" r="2.5" fill="#60a5fa"/><circle cx="1032" cy="607" r="2.5" fill="#facc15"/><circle cx="1052" cy="607" r="2.5" fill="#3fb950"/><circle cx="1072" cy="607" r="2.5" fill="#e6edf3"/><circle cx="1092" cy="607" r="2.5" fill="#f85149"/><circle cx="92" cy="615" r="2.5" fill="#60a5fa"/><circle cx="112" cy="615" r="2.5" fill="#facc15"/><circle cx="132" cy="615" r="2.5" fill="#3fb950"/><circle cx="152" cy="615" r="2.5" fill="#e6edf3"/><circle cx="172" cy="615" r="2.5" fill="#f85149"/><circle cx="192" cy="615" r="2.5" fill="#60a5fa"/><circle cx="212" cy="615" r="2.5" fill="#facc15"/><circle cx="232" cy="615" r="2.5" fill="#3fb950"/><circle cx="252" cy="615" r="2.5" fill="#e6edf3"/><circle cx="272" cy="615" r="2.5" fill="#f85149"/><circle cx="292" cy="615" r="2.5" fill="#60a5fa"/><circle cx="312" cy="615" r="2.5" fill="#facc15"/><circle cx="332" cy="615" r="2.5" fill="#3fb950"/><circle cx="352" cy="615" r="2.5" fill="#e6edf3"/><circle cx="372" cy="615" r="2.5" fill="#f85149"/><circle cx="392" cy="615" r="2.5" fill="#60a5fa"/><circle cx="412" cy="615" r="2.5" fill="#facc15"/><circle cx="432" cy="615" r="2.5" fill="#3fb950"/><circle cx="452" cy="615" r="2.5" fill="#e6edf3"/><circle cx="472" cy="615" r="2.5" fill="#f85149"/><circle cx="492" cy="615" r="2.5" fill="#60a5fa"/><circle cx="512" cy="615" r="2.5" fill="#facc15"/><circle cx="532" cy="615" r="2.5" fill="#3fb950"/><circle cx="552" cy="615" r="2.5" fill="#e6edf3"/><circle cx="572" cy="615" r="2.5" fill="#f85149"/><circle cx="592" cy="615" r="2.5" fill="#60a5fa"/><circle cx="612" cy="615" r="2.5" fill="#facc15"/><circle cx="632" cy="615" r="2.5" fill="#3fb950"/><circle cx="652" cy="615" r="2.5" fill="#e6edf3"/><circle cx="672" cy="615" r="2.5" fill="#f85149"/><circle cx="692" cy="615" r="2.5" fill="#60a5fa"/><circle cx="712" cy="615" r="2.5" fill="#facc15"/><circle cx="732" cy="615" r="2.5" fill="#3fb950"/><circle cx="752" cy="615" r="2.5" fill="#e6edf3"/><circle cx="772" cy="615" r="2.5" fill="#f85149"/><circle cx="792" cy="615" r="2.5" fill="#60a5fa"/><circle cx="812" cy="615" r="2.5" fill="#facc15"/><circle cx="832" cy="615" r="2.5" fill="#3fb950"/><circle cx="852" cy="615" r="2.5" fill="#e6edf3"/><circle cx="872" cy="615" r="2.5" fill="#f85149"/><circle cx="892" cy="615" r="2.5" fill="#60a5fa"/><circle cx="912" cy="615" r="2.5" fill="#facc15"/><circle cx="932" cy="615" r="2.5" fill="#3fb950"/><circle cx="952" cy="615" r="2.5" fill="#e6edf3"/><circle cx="972" cy="615" r="2.5" fill="#f85149"/><circle cx="992" cy="615" r="2.5" fill="#60a5fa"/><circle cx="1012" cy="615" r="2.5" fill="#facc15"/><circle cx="1032" cy="615" r="2.5" fill="#3fb950"/><circle cx="1052" cy="615" r="2.5" fill="#e6edf3"/><circle cx="1072" cy="615" r="2.5" fill="#f85149"/><circle cx="1092" cy="615" r="2.5" fill="#60a5fa"/></g>
+  <rect x="60" y="628" width="1080" height="30" fill="#30363d"/>
+  <line x1="60" y1="643" x2="1140" y2="643" stroke="#e6edf3" stroke-width="2" stroke-dasharray="12 10"/>
+  <rect x="180" y="628" width="10" height="30" fill="url(#checker)"/>
+  <g><circle cx="70" cy="643" r="7" fill="#14171b" stroke="#8b949e" stroke-width="1"/><circle cx="70" cy="643" r="2.5" fill="#30363d"/><circle cx="86" cy="643" r="7" fill="#14171b" stroke="#8b949e" stroke-width="1"/><circle cx="86" cy="643" r="2.5" fill="#30363d"/><circle cx="102" cy="643" r="7" fill="#14171b" stroke="#8b949e" stroke-width="1"/><circle cx="102" cy="643" r="2.5" fill="#30363d"/><circle cx="1098" cy="643" r="7" fill="#14171b" stroke="#8b949e" stroke-width="1"/><circle cx="1098" cy="643" r="2.5" fill="#30363d"/><circle cx="1114" cy="643" r="7" fill="#14171b" stroke="#8b949e" stroke-width="1"/><circle cx="1114" cy="643" r="2.5" fill="#30363d"/><circle cx="1130" cy="643" r="7" fill="#14171b" stroke="#8b949e" stroke-width="1"/><circle cx="1130" cy="643" r="2.5" fill="#30363d"/></g>
+  <use href="#carRed" xlink:href="#carRed" transform="translate(420,643) scale(0.55)"/>
+  <use href="#carBlue" xlink:href="#carBlue" transform="translate(700,643) scale(0.55)"/>
+  <use href="#carYellow" xlink:href="#carYellow" transform="translate(980,643) scale(0.55)"/>
 </svg>
