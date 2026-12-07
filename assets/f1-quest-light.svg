@@ -1,4 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Featured Race — Day-2 Smart Contract Fundamentals, IEM Vault">
+  <style>
+    @keyframes questRed{0.0%{transform:translate(830.0px,190.0px) rotate(-90.0deg)}4.2%{transform:translate(843.9px,169.0px) rotate(-33.8deg)}8.3%{transform:translate(867.6px,158.1px) rotate(-18.1deg)}12.5%{transform:translate(892.3px,151.8px) rotate(-11.2deg)}16.7%{transform:translate(918.6px,147.8px) rotate(-6.5deg)}20.8%{transform:translate(944.9px,145.6px) rotate(-3.0deg)}25.0%{transform:translate(970.0px,145.0px) rotate(0.0deg)}29.2%{transform:translate(995.1px,145.6px) rotate(3.0deg)}33.3%{transform:translate(1021.4px,147.8px) rotate(6.5deg)}37.5%{transform:translate(1047.7px,151.8px) rotate(11.2deg)}41.7%{transform:translate(1072.4px,158.1px) rotate(18.1deg)}45.8%{transform:translate(1096.1px,169.0px) rotate(33.8deg)}50.0%{transform:translate(1110.0px,190.0px) rotate(90.0deg)}54.2%{transform:translate(1096.1px,211.0px) rotate(146.2deg)}58.3%{transform:translate(1072.4px,221.9px) rotate(161.9deg)}62.5%{transform:translate(1047.7px,228.2px) rotate(168.8deg)}66.7%{transform:translate(1021.4px,232.2px) rotate(173.5deg)}70.8%{transform:translate(995.1px,234.4px) rotate(177.0deg)}75.0%{transform:translate(970.0px,235.0px) rotate(180.0deg)}79.2%{transform:translate(944.9px,234.4px) rotate(-177.0deg)}83.3%{transform:translate(918.6px,232.2px) rotate(-173.5deg)}87.5%{transform:translate(892.3px,228.2px) rotate(-168.8deg)}91.7%{transform:translate(867.6px,221.9px) rotate(-161.9deg)}95.8%{transform:translate(843.9px,211.0px) rotate(-146.2deg)}100.0%{transform:translate(830.0px,190.0px) rotate(-90.0deg)}}
+    .carQuestRed{animation:questRed 8s linear infinite}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
   <defs>
     <pattern id="checker" width="8" height="8" patternUnits="userSpaceOnUse">
       <rect width="8" height="8" fill="#f6efdd"/>
@@ -37,10 +42,8 @@
   <use href="#miniTrack" xlink:href="#miniTrack" fill="none" stroke="#4a7c43" stroke-width="44" stroke-linejoin="round"/>
   <use href="#miniTrack" xlink:href="#miniTrack" fill="none" stroke="#33383e" stroke-width="28" stroke-linejoin="round"/>
   <use href="#miniTrack" xlink:href="#miniTrack" fill="none" stroke="#f2e8d5" stroke-width="2.5" stroke-dasharray="10 9"/>
-  <use href="#carRed" xlink:href="#carRed" transform="translate(970,132)">
-    <animateMotion dur="8s" repeatCount="indefinite" rotate="auto">
-      <mpath href="#miniTrack" xlink:href="#miniTrack"/>
-    </animateMotion>
+  <use href="#carRed" xlink:href="#carRed" transform="translate(970,132)" class="carQuestRed">
+    
   </use>
   <text x="970" y="296" font-family="Courier New, monospace" font-size="15" font-weight="bold" letter-spacing="2" fill="#2e7d32" text-anchor="middle">● LIVE ON GITHUB PAGES</text>
 

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" role="img" aria-label="Checkered divider">
+  <defs>
+    <pattern id="checker" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#e6edf3"/>
+      <rect width="4" height="4" fill="#0d1117"/>
+      <rect x="4" y="4" width="4" height="4" fill="#0d1117"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="28" fill="url(#checker)"/>
+  <rect x="0" y="0" width="1200" height="3" fill="#30363d"/>
+  <rect x="0" y="25" width="1200" height="3" fill="#30363d"/>
+</svg>

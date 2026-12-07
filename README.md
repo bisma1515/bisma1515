@@ -1,14 +1,29 @@
-![Banner](./assets/f1-hero-light.svg)
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/f1-hero-dark.svg">
+  <img alt="Rubisma Baruna Cakra — Informatics Engineering Student, Retro Grand Prix profile" src="./assets/f1-hero-light.svg" width="100%">
+</picture>
+</p>
 
 # Rubisma Baruna Cakra
 
 **Informatics Engineering Student — Indonesia**
 
-![Divider](./assets/f1-divider-light.svg)
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/f1-divider-dark.svg">
+  <img alt="Checkered divider" src="./assets/f1-divider-light.svg" width="100%">
+</picture>
+</p>
 
 > Building, learning, and shipping — one project at a time.
 
-![Tagline](./assets/f1-tagline-light.svg)
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/f1-tagline-dark.svg">
+  <img alt="Building, learning, and shipping — one project at a time." src="./assets/f1-tagline-light.svg" width="100%">
+</picture>
+</p>
 
 ## 👋 About Me
 
@@ -30,7 +45,12 @@ Technologies I actually use in my public repositories:
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
-![Pit Garage](./assets/f1-loadout-light.svg)
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/f1-loadout-dark.svg">
+  <img alt="Pit Garage — Tech Loadout of Rubisma Baruna Cakra" src="./assets/f1-loadout-light.svg" width="100%">
+</picture>
+</p>
 
 ## 🌱 Currently Learning
 
@@ -53,15 +73,41 @@ Smart contract fundamentals in Solidity on Avalanche — learning how contracts 
 ### 3. [Hello-World-Java](https://github.com/bisma1515/Hello-World-Java)
 My Hello World project in Java — the starting point of my Java journey.
 
-![Featured Race](./assets/f1-quest-light.svg)
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/f1-quest-dark.svg">
+  <img alt="Featured Race — Day-2 Smart Contract Fundamentals, IEM Vault" src="./assets/f1-quest-light.svg" width="100%">
+</picture>
+</p>
 
 ## 📊 GitHub Stats
 
-![Rubisma's GitHub stats](https://github-readme-stats.vercel.app/api?username=bisma1515&show_icons=true&theme=default)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bisma1515&layout=compact)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=bisma1515&show_icons=true&theme=github_dark">
+  <img alt="Rubisma's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=bisma1515&show_icons=true&theme=default">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=bisma1515&layout=compact&theme=github_dark">
+  <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bisma1515&layout=compact">
+</picture>
 
-![Season Board](./assets/f1-score-light.svg)
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/f1-score-dark.svg">
+  <img alt="Race Control — Season Board of Rubisma Baruna Cakra" src="./assets/f1-score-light.svg" width="100%">
+</picture>
+</p>
 
-![Divider](./assets/f1-divider-light.svg)
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/f1-divider-dark.svg">
+  <img alt="Checkered divider" src="./assets/f1-divider-light.svg" width="100%">
+</picture>
+</p>
 
-![Footer Art](./assets/f1-end-light.svg)
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/f1-end-dark.svg">
+  <img alt="Thanks for visiting — see you at the next Grand Prix" src="./assets/f1-end-light.svg" width="100%">
+</picture>
+</p>

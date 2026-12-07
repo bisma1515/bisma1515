@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="Pit Garage — Tech Loadout of Rubisma Baruna Cakra">
+  <style>
+    @keyframes loadoutRed{0.0%{transform:translate(80.0px,444.0px) rotate(0.0deg)}10.0%{transform:translate(184.0px,444.0px) rotate(0.0deg)}20.0%{transform:translate(288.0px,444.0px) rotate(0.0deg)}30.0%{transform:translate(392.0px,444.0px) rotate(0.0deg)}40.0%{transform:translate(496.0px,444.0px) rotate(0.0deg)}50.0%{transform:translate(600.0px,444.0px) rotate(0.0deg)}60.0%{transform:translate(704.0px,444.0px) rotate(0.0deg)}70.0%{transform:translate(808.0px,444.0px) rotate(0.0deg)}80.0%{transform:translate(912.0px,444.0px) rotate(0.0deg)}90.0%{transform:translate(1016.0px,444.0px) rotate(0.0deg)}100.0%{transform:translate(1120.0px,444.0px) rotate(0.0deg)}}
+    .carLoadoutRed{animation:loadoutRed 9s linear infinite}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <g id="carRed">
+      <rect x="-24" y="-11" width="7" height="22" rx="1.5" fill="#20242a"/>
+      <rect x="-16" y="-12.5" width="9" height="5" rx="1" fill="#14171b"/>
+      <rect x="-16" y="7.5" width="9" height="5" rx="1" fill="#14171b"/>
+      <rect x="8" y="-12" width="8" height="5" rx="1" fill="#14171b"/>
+      <rect x="8" y="7" width="8" height="5" rx="1" fill="#14171b"/>
+      <path d="M -18,-5 L 8,-5 L 12,-3 L 26,0 L 12,3 L 8,5 L -18,5 Z" fill="#f85149"/>
+      <rect x="-14" y="-4" width="13" height="8" fill="#da3633"/>
+      <circle cx="-4" cy="0" r="3.4" fill="#e6edf3"/>
+      <circle cx="-4" cy="0" r="1.7" fill="#20242a"/>
+    </g>
+  </defs>
+
+
+  <text x="600" y="66" font-family="Arial Black, Arial, sans-serif" font-size="38" font-weight="900" letter-spacing="1" fill="#e6edf3" text-anchor="middle">PIT GARAGE · TECH LOADOUT</text>
+  <text x="600" y="96" font-family="Courier New, monospace" font-size="16" letter-spacing="3" fill="#8b949e" text-anchor="middle">DRIVER 1 · EQUIPPED PARTS &amp; UPGRADE QUEUE</text>
+
+  <rect x="60" y="120" width="520" height="44" fill="#f85149"/>
+  <text x="80" y="149" font-family="Courier New, monospace" font-size="18" font-weight="bold" letter-spacing="1" fill="#e6edf3">EQUIPPED — RACE READY</text>
+  <g font-family="Verdana, Arial, sans-serif" font-size="20" font-weight="bold" fill="#e6edf3">
+    <rect x="80" y="174" width="30" height="30" rx="5" fill="#ED8B00"/><text x="95" y="195" font-size="14" fill="#ffffff" text-anchor="middle">Jv</text><text x="124" y="196">Java</text><text x="560" y="196" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#3fb950" text-anchor="end">● RACE READY</text>
+    <rect x="80" y="214" width="30" height="30" rx="5" fill="#F7DF1E"/><text x="95" y="235" font-size="14" fill="#0d1117" text-anchor="middle">JS</text><text x="124" y="236">JavaScript</text><text x="560" y="236" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#3fb950" text-anchor="end">● RACE READY</text>
+    <rect x="80" y="254" width="30" height="30" rx="5" fill="#E34F26"/><text x="95" y="275" font-size="14" fill="#ffffff" text-anchor="middle">H5</text><text x="124" y="276">HTML5</text><text x="560" y="276" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#3fb950" text-anchor="end">● RACE READY</text>
+    <rect x="80" y="294" width="30" height="30" rx="5" fill="#1572B6"/><text x="95" y="315" font-size="14" fill="#ffffff" text-anchor="middle">C3</text><text x="124" y="316">CSS3</text><text x="560" y="316" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#3fb950" text-anchor="end">● RACE READY</text>
+    <rect x="80" y="334" width="30" height="30" rx="5" fill="#F05032"/><text x="95" y="355" font-size="14" fill="#ffffff" text-anchor="middle">Gt</text><text x="124" y="356">Git</text><text x="560" y="356" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#3fb950" text-anchor="end">● RACE READY</text>
+    <rect x="80" y="374" width="30" height="30" rx="5" fill="#007ACC"/><text x="95" y="395" font-size="14" fill="#ffffff" text-anchor="middle">VS</text><text x="124" y="396">VS Code</text><text x="560" y="396" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#3fb950" text-anchor="end">● RACE READY</text>
+  </g>
+
+  <rect x="620" y="120" width="520" height="44" fill="#d29922"/>
+  <text x="640" y="149" font-family="Courier New, monospace" font-size="18" font-weight="bold" letter-spacing="1" fill="#0d1117">UPGRADE QUEUE — IN TRAINING</text>
+  <g font-family="Verdana, Arial, sans-serif" font-size="20" font-weight="bold" fill="#e6edf3">
+    <rect x="640" y="174" width="30" height="30" rx="5" fill="#3776AB"/><text x="655" y="195" font-size="14" fill="#ffffff" text-anchor="middle">Py</text><text x="684" y="196">Python</text><text x="1120" y="196" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#d29922" text-anchor="end">○ IN TRAINING</text>
+    <rect x="640" y="214" width="30" height="30" rx="5" fill="#777BB4"/><text x="655" y="235" font-size="14" fill="#ffffff" text-anchor="middle">Ph</text><text x="684" y="236">PHP</text><text x="1120" y="236" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#d29922" text-anchor="end">○ IN TRAINING</text>
+    <rect x="640" y="254" width="30" height="30" rx="5" fill="#4479A1"/><text x="655" y="275" font-size="14" fill="#ffffff" text-anchor="middle">My</text><text x="684" y="276">MySQL</text><text x="1120" y="276" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#d29922" text-anchor="end">○ IN TRAINING</text>
+    <rect x="640" y="294" width="30" height="30" rx="5" fill="#2496ED"/><text x="655" y="315" font-size="14" fill="#ffffff" text-anchor="middle">Dk</text><text x="684" y="316">Docker</text><text x="1120" y="316" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#d29922" text-anchor="end">○ IN TRAINING</text>
+    <rect x="640" y="334" width="30" height="30" rx="5" fill="#20242a"/><text x="655" y="355" font-size="14" fill="#FCC624" text-anchor="middle">Lx</text><text x="684" y="356">Linux</text><text x="1120" y="356" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#d29922" text-anchor="end">○ IN TRAINING</text>
+  </g>
+
+  <rect x="60" y="430" width="1080" height="28" fill="#30363d"/>
+  <line x1="60" y1="444" x2="1140" y2="444" stroke="#e6edf3" stroke-width="2.5" stroke-dasharray="12 10"/>
+  <use href="#carRed" xlink:href="#carRed" transform="translate(200,444)" class="carLoadoutRed">
+  </use>
+</svg>

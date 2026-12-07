@@ -1,4 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Rubisma Baruna Cakra — Informatics Engineering Student, Retro Grand Prix profile">
+  <style>
+    @keyframes heroRed{0.0%{transform:translate(200.0px,480.0px) rotate(180.0deg)}2.5%{transform:translate(147.0px,467.4px) rotate(-149.8deg)}5.0%{transform:translate(118.4px,423.4px) rotate(-91.3deg)}7.5%{transform:translate(142.6px,376.7px) rotate(-38.9deg)}10.0%{transform:translate(193.7px,358.5px) rotate(-3.1deg)}12.5%{transform:translate(247.0px,368.5px) rotate(24.7deg)}15.0%{transform:translate(295.0px,356.3px) rotate(-47.0deg)}17.5%{transform:translate(334.2px,318.3px) rotate(-33.5deg)}20.0%{transform:translate(386.0px,303.3px) rotate(-0.0deg)}22.5%{transform:translate(440.0px,312.9px) rotate(16.5deg)}25.0%{transform:translate(492.5px,328.4px) rotate(13.3deg)}27.5%{transform:translate(547.4px,328.4px) rotate(-12.2deg)}30.0%{transform:translate(599.6px,311.9px) rotate(-18.8deg)}32.5%{transform:translate(652.9px,300.2px) rotate(-3.0deg)}35.0%{transform:translate(706.0px,311.4px) rotate(27.2deg)}37.5%{transform:translate(752.1px,341.1px) rotate(31.8deg)}40.0%{transform:translate(802.7px,360.4px) rotate(8.2deg)}42.5%{transform:translate(857.4px,356.0px) rotate(-15.4deg)}45.0%{transform:translate(909.5px,338.6px) rotate(-17.3deg)}47.5%{transform:translate(963.1px,330.0px) rotate(0.7deg)}50.0%{transform:translate(1017.3px,337.1px) rotate(14.6deg)}52.5%{transform:translate(1067.4px,359.8px) rotate(36.4deg)}55.0%{transform:translate(1098.2px,403.7px) rotate(76.9deg)}57.5%{transform:translate(1087.9px,455.7px) rotate(127.3deg)}60.0%{transform:translate(1042.7px,485.2px) rotate(162.4deg)}62.5%{transform:translate(988.6px,491.7px) rotate(-177.5deg)}65.0%{transform:translate(934.9px,481.5px) rotate(-160.8deg)}67.5%{transform:translate(885.5px,458.2px) rotate(-152.6deg)}70.0%{transform:translate(833.7px,440.7px) rotate(-173.7deg)}72.5%{transform:translate(779.7px,448.5px) rotate(156.6deg)}75.0%{transform:translate(732.4px,475.4px) rotate(150.7deg)}77.5%{transform:translate(681.1px,493.8px) rotate(171.5deg)}80.0%{transform:translate(625.9px,492.4px) rotate(-169.5deg)}82.5%{transform:translate(573.4px,477.4px) rotate(-161.7deg)}85.0%{transform:translate(520.0px,464.9px) rotate(-175.8deg)}87.5%{transform:translate(466.0px,471.7px) rotate(162.4deg)}90.0%{transform:translate(415.1px,492.6px) rotate(158.5deg)}92.5%{transform:translate(362.1px,504.6px) rotate(176.5deg)}95.0%{transform:translate(307.5px,500.7px) rotate(-168.6deg)}97.5%{transform:translate(254.5px,487.0px) rotate(-166.2deg)}100.0%{transform:translate(200.0px,480.0px) rotate(180.0deg)}}
+    .carHeroBlue{animation:heroRed 16s linear infinite;animation-delay:-8s}
+    @keyframes heroRed{0.0%{transform:translate(200.0px,480.0px) rotate(180.0deg)}2.5%{transform:translate(147.0px,467.4px) rotate(-149.8deg)}5.0%{transform:translate(118.4px,423.4px) rotate(-91.3deg)}7.5%{transform:translate(142.6px,376.7px) rotate(-38.9deg)}10.0%{transform:translate(193.7px,358.5px) rotate(-3.1deg)}12.5%{transform:translate(247.0px,368.5px) rotate(24.7deg)}15.0%{transform:translate(295.0px,356.3px) rotate(-47.0deg)}17.5%{transform:translate(334.2px,318.3px) rotate(-33.5deg)}20.0%{transform:translate(386.0px,303.3px) rotate(-0.0deg)}22.5%{transform:translate(440.0px,312.9px) rotate(16.5deg)}25.0%{transform:translate(492.5px,328.4px) rotate(13.3deg)}27.5%{transform:translate(547.4px,328.4px) rotate(-12.2deg)}30.0%{transform:translate(599.6px,311.9px) rotate(-18.8deg)}32.5%{transform:translate(652.9px,300.2px) rotate(-3.0deg)}35.0%{transform:translate(706.0px,311.4px) rotate(27.2deg)}37.5%{transform:translate(752.1px,341.1px) rotate(31.8deg)}40.0%{transform:translate(802.7px,360.4px) rotate(8.2deg)}42.5%{transform:translate(857.4px,356.0px) rotate(-15.4deg)}45.0%{transform:translate(909.5px,338.6px) rotate(-17.3deg)}47.5%{transform:translate(963.1px,330.0px) rotate(0.7deg)}50.0%{transform:translate(1017.3px,337.1px) rotate(14.6deg)}52.5%{transform:translate(1067.4px,359.8px) rotate(36.4deg)}55.0%{transform:translate(1098.2px,403.7px) rotate(76.9deg)}57.5%{transform:translate(1087.9px,455.7px) rotate(127.3deg)}60.0%{transform:translate(1042.7px,485.2px) rotate(162.4deg)}62.5%{transform:translate(988.6px,491.7px) rotate(-177.5deg)}65.0%{transform:translate(934.9px,481.5px) rotate(-160.8deg)}67.5%{transform:translate(885.5px,458.2px) rotate(-152.6deg)}70.0%{transform:translate(833.7px,440.7px) rotate(-173.7deg)}72.5%{transform:translate(779.7px,448.5px) rotate(156.6deg)}75.0%{transform:translate(732.4px,475.4px) rotate(150.7deg)}77.5%{transform:translate(681.1px,493.8px) rotate(171.5deg)}80.0%{transform:translate(625.9px,492.4px) rotate(-169.5deg)}82.5%{transform:translate(573.4px,477.4px) rotate(-161.7deg)}85.0%{transform:translate(520.0px,464.9px) rotate(-175.8deg)}87.5%{transform:translate(466.0px,471.7px) rotate(162.4deg)}90.0%{transform:translate(415.1px,492.6px) rotate(158.5deg)}92.5%{transform:translate(362.1px,504.6px) rotate(176.5deg)}95.0%{transform:translate(307.5px,500.7px) rotate(-168.6deg)}97.5%{transform:translate(254.5px,487.0px) rotate(-166.2deg)}100.0%{transform:translate(200.0px,480.0px) rotate(180.0deg)}}
+    .carHeroRed{animation:heroRed 16s linear infinite}
+    @keyframes flagWave{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+    .flagA{animation:flagWave 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:0% 100%}
+    .flagB{animation:flagWave 1.6s ease-in-out infinite;animation-delay:-.8s;transform-box:fill-box;transform-origin:100% 100%}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
   <defs>
     <pattern id="checker" width="8" height="8" patternUnits="userSpaceOnUse">
       <rect width="8" height="8" fill="#f6efdd"/>
@@ -52,24 +62,20 @@
   <rect x="580" y="452" width="10" height="56" fill="url(#checker)" stroke="#20242a" stroke-width="1"/>
   <g>
     <line x1="566" y1="452" x2="566" y2="420" stroke="#20242a" stroke-width="2.5"/>
-    <rect x="566" y="420" width="24" height="14" fill="url(#checker)" stroke="#20242a" stroke-width="1">
-      <animateTransform attributeName="transform" type="rotate" values="-4 566 420; 4 566 420; -4 566 420" dur="1.6s" repeatCount="indefinite"/>
+    <rect x="566" y="420" width="24" height="14" fill="url(#checker)" stroke="#20242a" stroke-width="1" class="flagA">
+      
     </rect>
     <line x1="598" y1="452" x2="598" y2="420" stroke="#20242a" stroke-width="2.5"/>
-    <rect x="574" y="420" width="24" height="14" fill="url(#checker)" stroke="#20242a" stroke-width="1">
-      <animateTransform attributeName="transform" type="rotate" values="4 598 420; -4 598 420; 4 598 420" dur="1.6s" repeatCount="indefinite"/>
+    <rect x="574" y="420" width="24" height="14" fill="url(#checker)" stroke="#20242a" stroke-width="1" class="flagB">
+      
     </rect>
   </g>
 
-  <use href="#carBlue" xlink:href="#carBlue" transform="translate(700,302) rotate(8)">
-    <animateMotion dur="16s" begin="-8s" repeatCount="indefinite" rotate="auto">
-      <mpath href="#trackPath" xlink:href="#trackPath"/>
-    </animateMotion>
+  <use href="#carBlue" xlink:href="#carBlue" transform="translate(700,302) rotate(8)" class="carHeroBlue">
+    
   </use>
-  <use href="#carRed" xlink:href="#carRed" transform="translate(520,480) rotate(10)">
-    <animateMotion dur="16s" repeatCount="indefinite" rotate="auto">
-      <mpath href="#trackPath" xlink:href="#trackPath"/>
-    </animateMotion>
+  <use href="#carRed" xlink:href="#carRed" transform="translate(520,480) rotate(10)" class="carHeroRed">
+    
   </use>
 
   <text x="60" y="576" font-family="Courier New, monospace" font-size="16" font-weight="bold" letter-spacing="2" fill="#1e3a5f">SEASON 2025</text>

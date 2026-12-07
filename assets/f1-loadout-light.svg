@@ -1,4 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="Pit Garage — Tech Loadout of Rubisma Baruna Cakra">
+  <style>
+    @keyframes loadoutRed{0.0%{transform:translate(80.0px,444.0px) rotate(0.0deg)}10.0%{transform:translate(184.0px,444.0px) rotate(0.0deg)}20.0%{transform:translate(288.0px,444.0px) rotate(0.0deg)}30.0%{transform:translate(392.0px,444.0px) rotate(0.0deg)}40.0%{transform:translate(496.0px,444.0px) rotate(0.0deg)}50.0%{transform:translate(600.0px,444.0px) rotate(0.0deg)}60.0%{transform:translate(704.0px,444.0px) rotate(0.0deg)}70.0%{transform:translate(808.0px,444.0px) rotate(0.0deg)}80.0%{transform:translate(912.0px,444.0px) rotate(0.0deg)}90.0%{transform:translate(1016.0px,444.0px) rotate(0.0deg)}100.0%{transform:translate(1120.0px,444.0px) rotate(0.0deg)}}
+    .carLoadoutRed{animation:loadoutRed 9s linear infinite}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
   <defs>
     <g id="carRed">
       <rect x="-24" y="-11" width="7" height="22" rx="1.5" fill="#20242a"/>
@@ -43,7 +48,6 @@
 
   <rect x="60" y="430" width="1080" height="28" fill="#33383e"/>
   <line x1="60" y1="444" x2="1140" y2="444" stroke="#f2e8d5" stroke-width="2.5" stroke-dasharray="12 10"/>
-  <use href="#carRed" xlink:href="#carRed" transform="translate(200,444)">
-    <animateMotion dur="9s" repeatCount="indefinite" path="M 80,444 L 1120,444"/>
+  <use href="#carRed" xlink:href="#carRed" transform="translate(200,444)" class="carLoadoutRed">
   </use>
 </svg>

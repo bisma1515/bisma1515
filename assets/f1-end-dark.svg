@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Thanks for visiting — see you at the next Grand Prix">
+  <style>
+    @keyframes endRed{0.0%{transform:translate(40.0px,225.0px) rotate(0.0deg)}10.0%{transform:translate(152.0px,225.0px) rotate(0.0deg)}20.0%{transform:translate(264.0px,225.0px) rotate(0.0deg)}30.0%{transform:translate(376.0px,225.0px) rotate(0.0deg)}40.0%{transform:translate(488.0px,225.0px) rotate(0.0deg)}50.0%{transform:translate(600.0px,225.0px) rotate(0.0deg)}60.0%{transform:translate(712.0px,225.0px) rotate(0.0deg)}70.0%{transform:translate(824.0px,225.0px) rotate(0.0deg)}80.0%{transform:translate(936.0px,225.0px) rotate(0.0deg)}90.0%{transform:translate(1048.0px,225.0px) rotate(0.0deg)}100.0%{transform:translate(1160.0px,225.0px) rotate(0.0deg)}}
+    .carEndBlue{animation:endRed 7s linear infinite;animation-delay:-3.5s}
+    @keyframes endRed{0.0%{transform:translate(40.0px,225.0px) rotate(0.0deg)}10.0%{transform:translate(152.0px,225.0px) rotate(0.0deg)}20.0%{transform:translate(264.0px,225.0px) rotate(0.0deg)}30.0%{transform:translate(376.0px,225.0px) rotate(0.0deg)}40.0%{transform:translate(488.0px,225.0px) rotate(0.0deg)}50.0%{transform:translate(600.0px,225.0px) rotate(0.0deg)}60.0%{transform:translate(712.0px,225.0px) rotate(0.0deg)}70.0%{transform:translate(824.0px,225.0px) rotate(0.0deg)}80.0%{transform:translate(936.0px,225.0px) rotate(0.0deg)}90.0%{transform:translate(1048.0px,225.0px) rotate(0.0deg)}100.0%{transform:translate(1160.0px,225.0px) rotate(0.0deg)}}
+    .carEndRed{animation:endRed 7s linear infinite}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <pattern id="checker" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#e6edf3"/>
+      <rect width="4" height="4" fill="#0d1117"/>
+      <rect x="4" y="4" width="4" height="4" fill="#0d1117"/>
+    </pattern>
+    <path id="straightPath" d="M 40,225 L 1160,225"/>
+    <g id="carRed">
+      <rect x="-24" y="-11" width="7" height="22" rx="1.5" fill="#20242a"/>
+      <rect x="-16" y="-12.5" width="9" height="5" rx="1" fill="#14171b"/>
+      <rect x="-16" y="7.5" width="9" height="5" rx="1" fill="#14171b"/>
+      <rect x="8" y="-12" width="8" height="5" rx="1" fill="#14171b"/>
+      <rect x="8" y="7" width="8" height="5" rx="1" fill="#14171b"/>
+      <path d="M -18,-5 L 8,-5 L 12,-3 L 26,0 L 12,3 L 8,5 L -18,5 Z" fill="#f85149"/>
+      <rect x="-14" y="-4" width="13" height="8" fill="#da3633"/>
+      <circle cx="-4" cy="0" r="3.4" fill="#e6edf3"/>
+      <circle cx="-4" cy="0" r="1.7" fill="#20242a"/>
+    </g>
+    <g id="carBlue">
+      <rect x="-24" y="-11" width="7" height="22" rx="1.5" fill="#20242a"/>
+      <rect x="-16" y="-12.5" width="9" height="5" rx="1" fill="#14171b"/>
+      <rect x="-16" y="7.5" width="9" height="5" rx="1" fill="#14171b"/>
+      <rect x="8" y="-12" width="8" height="5" rx="1" fill="#14171b"/>
+      <rect x="8" y="7" width="8" height="5" rx="1" fill="#14171b"/>
+      <path d="M -18,-5 L 8,-5 L 12,-3 L 26,0 L 12,3 L 8,5 L -18,5 Z" fill="#58a6ff"/>
+      <rect x="-14" y="-4" width="13" height="8" fill="#1f6feb"/>
+      <circle cx="-4" cy="0" r="3.4" fill="#e6edf3"/>
+      <circle cx="-4" cy="0" r="1.7" fill="#20242a"/>
+    </g>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="26" fill="url(#checker)"/>
+  <rect x="0" y="26" width="1200" height="3" fill="#30363d"/>
+
+  <text x="600" y="108" font-family="Arial Black, Arial, sans-serif" font-size="46" font-weight="900" letter-spacing="1" fill="#e6edf3" text-anchor="middle">THANKS FOR VISITING!</text>
+  <text x="600" y="148" font-family="Courier New, monospace" font-size="19" letter-spacing="3" fill="#8b949e" text-anchor="middle">SEE YOU AT THE NEXT GRAND PRIX</text>
+
+  <rect x="0" y="190" width="1200" height="70" fill="#30363d"/>
+  <line x1="0" y1="225" x2="1200" y2="225" stroke="#e6edf3" stroke-width="2.5" stroke-dasharray="14 12"/>
+  <rect x="596" y="190" width="10" height="70" fill="url(#checker)" stroke="#20242a" stroke-width="1"/>
+  <use href="#carBlue" xlink:href="#carBlue" transform="translate(700,225)" class="carEndBlue">
+    
+  </use>
+  <use href="#carRed" xlink:href="#carRed" transform="translate(120,225)" class="carEndRed">
+    
+  </use>
+
+  <text x="600" y="296" font-family="Courier New, monospace" font-size="15" letter-spacing="2" fill="#8b949e" text-anchor="middle">RUBISMA BARUNA CAKRA · 2025</text>
+</svg>
