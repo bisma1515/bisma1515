@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="Driver Profile — Senna McLaren MP4/4, Driver 12">
+  <style>
+    @keyframes driverRed{0%{transform:translate(240.0px,100.0px) rotate(0.0deg)}100%{transform:translate(960.0px,100.0px) rotate(0.0deg)}}
+    .carDriverRed{animation:driverRed 7s linear infinite}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <pattern id="checker" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#e6edf3"/>
+      <rect width="4" height="4" fill="#0d1117"/>
+      <rect x="4" y="4" width="4" height="4" fill="#0d1117"/>
+    </pattern>
+    <clipPath id="helmetClip"><circle cx="95" cy="105" r="30"/></clipPath>
+    <g id="carRed">
+      <rect x="-30" y="-14" width="5" height="28" rx="1" fill="#da3633"/>
+      <rect x="-30" y="-14" width="5" height="4" fill="#e6edf3"/>
+      <rect x="-30" y="10" width="5" height="4" fill="#e6edf3"/>
+      <rect x="-25" y="-8" width="4" height="16" fill="#20242a"/>
+      <rect x="-22" y="-14" width="8" height="5" rx="1" fill="#14171b"/>
+      <rect x="-22" y="9" width="8" height="5" rx="1" fill="#14171b"/>
+      <line x1="-18" y1="-9" x2="-10" y2="-4" stroke="#8b949e" stroke-width="1"/>
+      <line x1="-18" y1="9" x2="-10" y2="4" stroke="#8b949e" stroke-width="1"/>
+      <rect x="-21" y="-4.5" width="13" height="9" rx="2" fill="#e6edf3"/>
+      <rect x="-21" y="-4.5" width="13" height="2" fill="#f85149"/>
+      <text x="-14.5" y="3.5" font-family="Courier New, monospace" font-size="6.5" font-weight="bold" fill="#f85149" text-anchor="middle">12</text>
+      <rect x="-8" y="-10" width="13" height="5" rx="1.5" fill="#f85149"/>
+      <rect x="-8" y="5" width="13" height="5" rx="1.5" fill="#f85149"/>
+      <rect x="3" y="-10" width="2" height="5" fill="#20242a"/>
+      <rect x="3" y="5" width="2" height="5" fill="#20242a"/>
+      <ellipse cx="0" cy="0" rx="4.5" ry="4" fill="#e6edf3"/>
+      <circle cx="0" cy="0" r="3" fill="#ffd400"/>
+      <rect x="-3" y="-0.8" width="6" height="1.6" fill="#3fb950"/>
+      <rect x="2" y="-7.5" width="3" height="2" fill="#20242a"/>
+      <rect x="2" y="5.5" width="3" height="2" fill="#20242a"/>
+      <line x1="14" y1="-9" x2="6" y2="-4" stroke="#8b949e" stroke-width="1"/>
+      <line x1="14" y1="9" x2="6" y2="4" stroke="#8b949e" stroke-width="1"/>
+      <rect x="10" y="-14" width="7" height="5" rx="1" fill="#14171b"/>
+      <rect x="10" y="9" width="7" height="5" rx="1" fill="#14171b"/>
+      <path d="M 5,-3 L 26,-1.2 L 30,0 L 26,1.2 L 5,3 Z" fill="#f85149"/>
+      <path d="M 24,-1.2 L 30,0 L 24,1.2 Z" fill="#e6edf3"/>
+      <rect x="28" y="-13" width="4" height="26" rx="1" fill="#f85149"/>
+      <rect x="28" y="-13" width="4" height="4" fill="#e6edf3"/>
+      <rect x="28" y="9" width="4" height="4" fill="#e6edf3"/>
+    </g>
+  </defs>
+  <text x="60" y="48" font-family="Courier New, monospace" font-size="16" font-weight="bold" letter-spacing="2" fill="#e6edf3">DRIVER PROFILE</text>
+  <text x="1140" y="48" font-family="Courier New, monospace" font-size="16" font-weight="bold" letter-spacing="2" fill="#e6edf3" text-anchor="end">SEASON 2025</text>
+  <g clip-path="url(#helmetClip)">
+    <circle cx="95" cy="105" r="30" fill="#ffd400"/>
+    <rect x="60" y="98" width="70" height="8" fill="#3fb950"/>
+    <rect x="60" y="112" width="70" height="5" fill="#e6edf3"/>
+  </g>
+  <circle cx="95" cy="105" r="30" fill="none" stroke="#20242a" stroke-width="2"/>
+  <text x="95" y="152" font-family="Courier New, monospace" font-size="14" font-weight="bold" letter-spacing="1" fill="#e6edf3" text-anchor="middle">DRIVER 12</text>
+  <rect x="200" y="75" width="800" height="50" fill="#30363d"/>
+  <line x1="200" y1="100" x2="1000" y2="100" stroke="#e6edf3" stroke-width="2" stroke-dasharray="12 10"/>
+  <rect x="200" y="75" width="10" height="50" fill="url(#checker)"/>
+  <rect x="990" y="75" width="10" height="50" fill="url(#checker)"/>
+  <use href="#carRed" xlink:href="#carRed" class="carDriverRed" transform="translate(240,100) scale(0.8)"/>
+  <line x1="1080" y1="75" x2="1080" y2="125" stroke="#20242a" stroke-width="2.5"/>
+  <rect x="1080" y="75" width="28" height="18" fill="url(#checker)" stroke="#20242a" stroke-width="1"/>
+  <text x="1095" y="152" font-family="Courier New, monospace" font-size="14" font-weight="bold" letter-spacing="1" fill="#e6edf3" text-anchor="middle">EST. 2025</text>
+</svg>

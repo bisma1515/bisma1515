@@ -25,6 +25,13 @@
 </picture>
 </p>
 
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/f1-driver-dark.svg">
+  <img alt="Driver Profile — Senna McLaren MP4/4, Driver 12" src="./assets/f1-driver-light.svg" width="100%">
+</picture>
+</p>
+
 ## 👋 About Me
 
 Hi, I'm Rubisma Baruna Cakra, an Informatics Engineering student from Indonesia.
@@ -33,6 +40,13 @@ Hi, I'm Rubisma Baruna Cakra, an Informatics Engineering student from Indonesia.
 - 📍 Indonesia
 - 📅 Joined GitHub in 2025
 - 🌱 Focused on building real projects and learning by doing
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/f1-strip-dark.svg">
+  <img alt="Track divider — F1 car on a straight" src="./assets/f1-strip-light.svg" width="100%">
+</picture>
+</p>
 
 ## 🛠️ Tech Stack
 
@@ -52,6 +66,13 @@ Technologies I actually use in my public repositories:
 </picture>
 </p>
 
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/f1-pitstops-dark.svg">
+  <img alt="Pit Stops Ahead — Python, PHP, MySQL, Docker, Linux" src="./assets/f1-pitstops-light.svg" width="100%">
+</picture>
+</p>
+
 ## 🌱 Currently Learning
 
 > These are technologies I'm currently learning — not yet mastered or proven in my repositories:
@@ -61,6 +82,13 @@ Technologies I actually use in my public repositories:
 - MySQL — currently learning
 - Docker — currently learning
 - Linux — currently learning
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/f1-calendar-dark.svg">
+  <img alt="Race Calendar — three featured projects" src="./assets/f1-calendar-light.svg" width="100%">
+</picture>
+</p>
 
 ## 🚀 Featured Projects
 
@@ -77,6 +105,13 @@ My Hello World project in Java — the starting point of my Java journey.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/f1-quest-dark.svg">
   <img alt="Featured Race — Day-2 Smart Contract Fundamentals, IEM Vault" src="./assets/f1-quest-light.svg" width="100%">
+</picture>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/f1-strip-dark.svg">
+  <img alt="Track divider — F1 car on a straight" src="./assets/f1-strip-light.svg" width="100%">
 </picture>
 </p>
 
