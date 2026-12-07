@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Rubisma Baruna Cakra — Informatics Engineering Student, Retro Grand Prix profile">
+  <defs>
+    <pattern id="checker" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#f6efdd"/>
+      <rect width="4" height="4" fill="#20242a"/>
+      <rect x="4" y="4" width="4" height="4" fill="#20242a"/>
+    </pattern>
+    <path id="trackPath" d="M 200,480 C 130,480 100,430 130,390 C 155,355 210,350 250,370 C 290,390 300,330 350,310 C 400,290 450,320 500,330 C 560,340 600,300 660,300 C 720,300 740,350 800,360 C 860,370 900,330 960,330 C 1030,330 1100,360 1100,420 C 1100,470 1040,500 970,490 C 900,480 880,440 820,440 C 760,440 740,490 670,495 C 600,500 560,460 500,465 C 440,470 420,505 350,505 C 290,505 260,480 200,480 Z"/>
+    <g id="carRed">
+      <rect x="-24" y="-11" width="7" height="22" rx="1.5" fill="#20242a"/>
+      <rect x="-16" y="-12.5" width="9" height="5" rx="1" fill="#14171b"/>
+      <rect x="-16" y="7.5" width="9" height="5" rx="1" fill="#14171b"/>
+      <rect x="8" y="-12" width="8" height="5" rx="1" fill="#14171b"/>
+      <rect x="8" y="7" width="8" height="5" rx="1" fill="#14171b"/>
+      <path d="M -18,-5 L 8,-5 L 12,-3 L 26,0 L 12,3 L 8,5 L -18,5 Z" fill="#c1272d"/>
+      <rect x="-14" y="-4" width="13" height="8" fill="#8f1d22"/>
+      <circle cx="-4" cy="0" r="3.4" fill="#f2e8d5"/>
+      <circle cx="-4" cy="0" r="1.7" fill="#20242a"/>
+      <text x="-8.5" y="2.8" font-family="Courier New, monospace" font-size="7" font-weight="bold" fill="#f6efdd">1</text>
+    </g>
+    <g id="carBlue">
+      <rect x="-24" y="-11" width="7" height="22" rx="1.5" fill="#20242a"/>
+      <rect x="-16" y="-12.5" width="9" height="5" rx="1" fill="#14171b"/>
+      <rect x="-16" y="7.5" width="9" height="5" rx="1" fill="#14171b"/>
+      <rect x="8" y="-12" width="8" height="5" rx="1" fill="#14171b"/>
+      <rect x="8" y="7" width="8" height="5" rx="1" fill="#14171b"/>
+      <path d="M -18,-5 L 8,-5 L 12,-3 L 26,0 L 12,3 L 8,5 L -18,5 Z" fill="#1e3a5f"/>
+      <rect x="-14" y="-4" width="13" height="8" fill="#152a45"/>
+      <circle cx="-4" cy="0" r="3.4" fill="#f2e8d5"/>
+      <circle cx="-4" cy="0" r="1.7" fill="#20242a"/>
+      <text x="-8.5" y="2.8" font-family="Courier New, monospace" font-size="7" font-weight="bold" fill="#f6efdd">7</text>
+    </g>
+  </defs>
+
+  <rect width="1200" height="600" fill="#f2e8d5"/>
+  <rect x="12" y="12" width="1176" height="576" fill="none" stroke="#1e3a5f" stroke-width="3"/>
+  <rect x="20" y="20" width="1160" height="560" fill="none" stroke="#c9a227" stroke-width="1.5"/>
+
+  <text x="60" y="52" font-family="Courier New, monospace" font-size="19" font-weight="bold" letter-spacing="2" fill="#1e3a5f">DRIVER 01 · BISMA RACING</text>
+  <text x="600" y="52" font-family="Courier New, monospace" font-size="19" font-weight="bold" letter-spacing="2" fill="#1e3a5f" text-anchor="middle">MODE · GRAND PRIX</text>
+  <text x="1140" y="52" font-family="Courier New, monospace" font-size="19" font-weight="bold" letter-spacing="2" fill="#1e3a5f" text-anchor="end">STATUS · ON TRACK</text>
+
+  <text x="600" y="108" font-family="Courier New, monospace" font-size="18" letter-spacing="3" fill="#6b6252" text-anchor="middle">DRIVER 1 · INFORMATICS ENGINEERING STUDENT</text>
+  <text x="600" y="182" font-family="Arial Black, Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="1" fill="#1e3a5f" text-anchor="middle">RUBISMA BARUNA CAKRA</text>
+  <rect x="330" y="198" width="540" height="6" fill="#c9a227"/>
+  <text x="600" y="238" font-family="Verdana, Arial, sans-serif" font-size="22" fill="#33302a" text-anchor="middle">Informatics Engineering Student — Indonesia</text>
+
+  <use href="#trackPath" xlink:href="#trackPath" fill="none" stroke="#4a7c43" stroke-width="88" stroke-linejoin="round"/>
+  <use href="#trackPath" xlink:href="#trackPath" fill="none" stroke="#33383e" stroke-width="56" stroke-linejoin="round"/>
+  <use href="#trackPath" xlink:href="#trackPath" fill="none" stroke="#f2e8d5" stroke-width="3" stroke-dasharray="14 12"/>
+
+  <rect x="580" y="452" width="10" height="56" fill="url(#checker)" stroke="#20242a" stroke-width="1"/>
+  <g>
+    <line x1="566" y1="452" x2="566" y2="420" stroke="#20242a" stroke-width="2.5"/>
+    <rect x="566" y="420" width="24" height="14" fill="url(#checker)" stroke="#20242a" stroke-width="1">
+      <animateTransform attributeName="transform" type="rotate" values="-4 566 420; 4 566 420; -4 566 420" dur="1.6s" repeatCount="indefinite"/>
+    </rect>
+    <line x1="598" y1="452" x2="598" y2="420" stroke="#20242a" stroke-width="2.5"/>
+    <rect x="574" y="420" width="24" height="14" fill="url(#checker)" stroke="#20242a" stroke-width="1">
+      <animateTransform attributeName="transform" type="rotate" values="4 598 420; -4 598 420; 4 598 420" dur="1.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <use href="#carBlue" xlink:href="#carBlue" transform="translate(700,302) rotate(8)">
+    <animateMotion dur="16s" begin="-8s" repeatCount="indefinite" rotate="auto">
+      <mpath href="#trackPath" xlink:href="#trackPath"/>
+    </animateMotion>
+  </use>
+  <use href="#carRed" xlink:href="#carRed" transform="translate(520,480) rotate(10)">
+    <animateMotion dur="16s" repeatCount="indefinite" rotate="auto">
+      <mpath href="#trackPath" xlink:href="#trackPath"/>
+    </animateMotion>
+  </use>
+
+  <text x="60" y="576" font-family="Courier New, monospace" font-size="16" font-weight="bold" letter-spacing="2" fill="#1e3a5f">SEASON 2025</text>
+  <text x="600" y="576" font-family="Courier New, monospace" font-size="16" letter-spacing="2" fill="#6b6252" text-anchor="middle">RETRO GP · INFORMATICS PORTFOLIO</text>
+  <text x="1140" y="576" font-family="Courier New, monospace" font-size="16" font-weight="bold" letter-spacing="2" fill="#1e3a5f" text-anchor="end">EST. 2025</text>
+</svg>

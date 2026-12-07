@@ -1,14 +1,14 @@
-![Banner](./evo-banner_2.svg)
+![Banner](./assets/f1-hero-light.svg)
 
 # Rubisma Baruna Cakra
 
 **Informatics Engineering Student — Indonesia**
 
-![Divider](./divider.svg)
+![Divider](./assets/f1-divider-light.svg)
 
 > Building, learning, and shipping — one project at a time.
 
-![Tagline](./tagline.svg)
+![Tagline](./assets/f1-tagline-light.svg)
 
 ## 👋 About Me
 
@@ -29,6 +29,8 @@ Technologies I actually use in my public repositories:
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+![Pit Garage](./assets/f1-loadout-light.svg)
 
 ## 🌱 Currently Learning
 
@@ -51,11 +53,15 @@ Smart contract fundamentals in Solidity on Avalanche — learning how contracts 
 ### 3. [Hello-World-Java](https://github.com/bisma1515/Hello-World-Java)
 My Hello World project in Java — the starting point of my Java journey.
 
+![Featured Race](./assets/f1-quest-light.svg)
+
 ## 📊 GitHub Stats
 
 ![Rubisma's GitHub stats](https://github-readme-stats.vercel.app/api?username=bisma1515&show_icons=true&theme=default)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bisma1515&layout=compact)
 
-![Divider](./divider.svg)
+![Season Board](./assets/f1-score-light.svg)
 
-![Footer Art](./footer-art.svg)
+![Divider](./assets/f1-divider-light.svg)
+
+![Footer Art](./assets/f1-end-light.svg)

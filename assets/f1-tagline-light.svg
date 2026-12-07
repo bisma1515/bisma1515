@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="Building, learning, and shipping — one project at a time.">
+  <defs>
+    <pattern id="checker" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#f6efdd"/>
+      <rect width="4" height="4" fill="#20242a"/>
+      <rect x="4" y="4" width="4" height="4" fill="#20242a"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="90" fill="#f2e8d5"/>
+  <rect x="6" y="6" width="1188" height="78" fill="none" stroke="#1e3a5f" stroke-width="2.5"/>
+  <rect x="36" y="31" width="44" height="28" fill="url(#checker)" stroke="#20242a" stroke-width="1.5"/>
+  <rect x="1120" y="31" width="44" height="28" fill="url(#checker)" stroke="#20242a" stroke-width="1.5"/>
+  <text x="600" y="56" font-family="Courier New, monospace" font-size="20" font-weight="bold" letter-spacing="1" fill="#1e3a5f" text-anchor="middle">BUILDING, LEARNING, AND SHIPPING — ONE PROJECT AT A TIME.</text>
+</svg>
